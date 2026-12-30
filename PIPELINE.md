@@ -1,6 +1,6 @@
 # Reproducing the analyses
 
-For an offline check of Reports 01–04, use the [README](README.md).
+For an offline check of Reports 01–05, use the [README](README.md).
 The downloadable dataset contains the inputs for the verifier. Rebuilding
 individual tables from source requires additional files as described below.
 Run commands from the analysis repository with the Python environment active.
@@ -120,6 +120,35 @@ For Czech ingestion, `python pipeline/ingest_and_analyze_czech_mzcr.py --csv FIL
 converts the national CSV. Pass `--parquet FILE` instead to analyze an existing
 Parquet directly. For Report 04, `pipeline/analyze_czech_report04.py --parquet` accepts the
 released `tables/czech_mzcr_population_2024_01.parquet`.
+
+## Report 05
+
+[Report 05](https://github.com/afterdose/reports/blob/main/05-meddra-crosswalk-longitudinal-persistence-and-care-waterfall/REPORT.md) uses the published files directly. The script compares
+strict event mentions with active MedDRA terms, follows Dose-2 responses at
+3, 6 and 12 months and partitions medical-care reporters by highest visit type.
+
+Run from the analysis checkout. Set `DATA` to the downloaded dataset root and
+choose an output directory outside that root.
+
+```bash
+DATA="$HOME/.local/state/vsafe/release_staging/vsafe-vaers-mzcr"
+python pipeline/analyze_report05_complements.py --staging-dir "$DATA" --output-dir ./report05-output
+python validate/verify_reports.py --staging-dir "$DATA"
+```
+
+The producer also accepts `--data-dir "$DATA/tables"`. It writes
+`report05_complements_summary.json` with aggregate counts only. The keys
+in `longitudinal.primary.paths` give the three answers in chronological order.
+`Blank` indicates an eligible survey with an empty field. `Missing` indicates
+no eligible survey at that wave. Both states remain separate from `No`.
+
+With the reports checkout alongside analysis, Section 5 independently recounts
+the published JSON and checks the Markdown tables. To compare a new aggregate
+file with the published one, run
+
+```bash
+cmp report05-output/report05_complements_summary.json ../reports/tables/report05_complements_summary.json
+```
 
 ## Packaging processed data
 

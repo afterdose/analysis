@@ -115,16 +115,12 @@ Emergency room response for the same registrant, survey and start time.
   - **`405,091`** matched `0` standard check-ins (`6,691,020 + 405,091 = 7,096,111` exact; separately, `5,730` scored rows match `health_checkins_u3.parquet` 1:1, and post-`2022-08-01` / dose-4+ free-text entries fall after the structured extract cutoff).
 
 ### People Who Sought Care
-- Distinct registrants with any HEALTHCARE_VISITS: 679,277
-- ICAN reported: 782,913 (our count is 87% of ICAN's)
-- Gap of 103,636 people (13.2%) vs ICAN's figure.
-  Possible causes: ICAN counted across all check-in files
-  including ones our FOIA release may not cover, or
-  different inclusion criteria for "sought care".
+In the main structured check-ins, 797,396 registrants selected `Get care` in `HEALTH_IMPACT` on 1,060,209 rows. Of those registrants, 679,277 specified a visit type in `HEALTHCARE_VISITS` and 118,119 never specified one. Comparing either count with ICAN's 782,913 requires matching the care definition, files and observation cutoff.
 
 ### Per-Person Care Rollup
 | Metric | Check-in rows | Distinct registrants | Overcounting |
 |--------|--------------|---------------------|-------------|
 | Hospitalization | 83,690 | 71,911 | 16.4% |
 | Emergency room | 179,393 | 155,362 | 15.5% |
-| Any care | 871,608 | 679,277 | 28.3% |
+| Get care (HEALTH_IMPACT) | 1,060,209 | 797,396 | 33.0% |
+| Any specified visit (HEALTHCARE_VISITS) | 871,608 | 679,277 | 28.3% |

@@ -1,14 +1,14 @@
 """
-End-to-End Reproducibility Verification Script for Afterdose Reports 01-04.
+End-to-End Reproducibility Verification Script for Afterdose Reports 01-05.
 
 Runs directly against the staged Parquet bundle
 (`~/.local/state/vsafe/release_staging/vsafe-vaers-mzcr` by default)
 plus `analysis/release/starter_queries.sql` and asserts that every headline
-table and statistic across Reports 01, 02, 03, and 04 reproduces cleanly
+table and statistic across Reports 01, 02, 03, 04, and 05 reproduces cleanly
 (including Bridge A tier/quartile + adjusted partial r, Bridge B LOSO,
 Bridge C Moderna ZIP3xWeek FE, unified VAERS per-ID follow-up union,
 3-step VAERS lot decomposition, compact AESI adjudication recount parity,
-and person-level Czech MZCR).
+person-level Czech MZCR and the survey, attribution and care breakdowns).
 
 Usage:
     python validate/verify_reports.py
@@ -31,6 +31,7 @@ from scipy import stats
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.analyze_czech_report04 import compute_report04_metrics
 from pipeline.paths import STAGING_DIR
+from validate.report05 import compare, recount, verify_tables
 from pipeline.stats_utils import conditional_dispersion, partial_correlation, poisson_dispersion
 from pipeline.finalize_aesi_adjudication import wilson_ci
 from pipeline.reconcile_call_center_cp1252 import reconcile
@@ -860,6 +861,7 @@ def verify_report_02(v: Verifier, con: duckdb.DuckDBPyConnection, tdir: str):
     v.check_eq("r2.bridge_a_tier_within_1yr", tier_totals["within_1yr"], 6187)
     v.check_eq("r2.bridge_a_tier_age_missing", tier_totals["age_missing_in_vsafe"], 3036)
     v.check_eq("r2.bridge_a_total_pairs", sum(tier_totals.values()), 19716)
+    return term_pt_map
 
 
 def verify_report_03(v: Verifier, con: duckdb.DuckDBPyConnection, tdir: str):
@@ -1349,8 +1351,44 @@ def verify_report_04(v: Verifier, tdir: str):
     v.check_close("r4.d3_prior_co02_52w", d3["prior_moderna_d1_0_52w_acm"]["mh_adjusted_rr"], 0.9806, 0.001)
 
 
+def verify_report_05(v: Verifier, tdir: str, targets):
+    print("\n=== 5. Verifying Report 05 (MedDRA alternatives, follow-up and care) ===", flush=True)
+    counts = recount(tdir, targets)
+    terms = counts["crosswalk"]
+    v.check_eq("r5.terms", len(terms), 13)
+    for metric, expected in (("strict", 44235), ("gap", 5315), ("inactive_target", 110)):
+        v.check_eq(f"r5.{metric}", sum(t[metric] for t in terms.values()), expected)
+    for scope, expected in (("same", 5295), ("any", 5305)):
+        v.check_eq(f"r5.{scope}.active", sum(t[scope]["active"] for t in terms.values()), expected)
+        for term, row in terms.items():
+            v.check_eq(f"r5.{scope}.{term}.partition", sum(row[scope]["priority"].values()), row["gap"])
+    waves = counts["longitudinal"]["primary"]
+    for period, expected in (("pair", (14613, 3517, 2662, 1972)), ("triple", (4930, 851, 571, 401))):
+        summary = waves["repeat"][period]
+        v.check_eq(f"r5.{period}.impact", tuple(summary["overall"][k] for k in ("n", "unable", "care", "visit")), expected)
+        for dim in ("manufacturer", "age", "sex"):
+            v.check_eq(f"r5.{period}.{dim}", sum(row["n"] for row in summary[dim].values()), expected[0])
+    for key, expected in (("main", (9552126, 797396, 679277, 172192)),
+                          ("with_u3", (9565928, 798405, 680210, 172299))):
+        row = counts["waterfall"][key]
+        v.check_eq(f"r5.{key}.registered", row["registered"], 10094310)
+        v.check_eq(f"r5.{key}.care", tuple(row[k] for k in ("respondents", "care", "specified", "repeat")), expected)
+        v.check_eq(f"r5.{key}.tiers", sum(row["tiers"].values()), row["care"])
+        v.check_eq(f"r5.{key}.horizons", sum(r["care_rows"] for r in row["horizons"].values()), row["care_rows"])
+        v.check_eq(f"r5.{key}.unpaired", row["visit_without_care_rows"], 0)
+    if REPORTS.is_dir():
+        compare(v, "r5.aggregate", counts, report_table("report05_complements_summary"))
+        report_md = REPORTS.parent / "05-meddra-crosswalk-longitudinal-persistence-and-care-waterfall" / "REPORT.md"
+        if report_md.is_file():
+            verify_tables(v, counts, report_md)
+        else:
+            print("Report 05 Markdown unavailable. Skipping displayed table checks.")
+    else:
+        print("Place reports/tables beside analysis to compare all Report 05 aggregates.")
+
+
 def main():
-    parser = argparse.ArgumentParser(description="Verify Reports 01-04 reproducibility from staged Parquet bundle")
+    parser = argparse.ArgumentParser(description="Verify Reports 01-05 reproducibility from staged Parquet bundle")
     parser.add_argument("--staging-dir", default=STAGING_DIR)
     args = parser.parse_args()
 
@@ -1363,9 +1401,11 @@ def main():
     v = Verifier()
     verify_starter_queries(v, args.staging_dir)
     verify_report_01(v, con, tdir)
-    verify_report_02(v, con, tdir)
+    targets = verify_report_02(v, con, tdir)
     verify_report_03(v, con, tdir)
+    con.close()
     verify_report_04(v, tdir)
+    verify_report_05(v, tdir, targets)
 
     elapsed = time.time() - t0
     print(f"\n=== VERIFICATION COMPLETE in {elapsed:.1f}s: {v.passed} PASSED, {len(v.failed)} FAILED ===")

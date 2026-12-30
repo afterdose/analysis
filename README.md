@@ -7,7 +7,7 @@ national population registry (`NR-26-30`).
 
 [Analysis code](https://github.com/afterdose/analysis) · [Reports](https://github.com/afterdose/reports) · [Dataset](https://huggingface.co/datasets/afterdose/vsafe-vaers-mzcr)
 
-## Verify the reports offline
+## Verify Reports 01–05 offline
 
 Download the dataset with its `tables/` hierarchy intact. The verifier looks
 in `~/.local/state/vsafe/release_staging/vsafe-vaers-mzcr` by default.
@@ -24,8 +24,12 @@ python validate/verify_reports.py --staging-dir ~/.local/state/vsafe/release_sta
 If the dataset is elsewhere, pass its root to `--staging-dir`. The four
 [starter queries](release/starter_queries.sql) return 20, 20, 8 and 9 rows.
 Place `reports` alongside `analysis` to verify the aggregate JSON files and replay
-the Bridge A dispersion tests. This full run should finish with 580 passed and
-zero failed. No API keys or model calls are needed.
+the Bridge A dispersion tests. The full run also checks the tables printed in
+[Report 05](https://github.com/afterdose/reports/blob/main/05-meddra-crosswalk-longitudinal-persistence-and-care-waterfall/REPORT.md).
+No API keys or model calls are needed.
+
+[Report 05 reproduction instructions](PIPELINE.md#report-05) cover the MedDRA
+crosswalk, three-wave follow-up and the person-level medical-care breakdown.
 
 The bundle includes 30 Parquet tables and 13 redacted narrative shards.
 See the [hashes](release/approved_hashes.json), [redaction policy](pipeline/REDACTIONS.md)
