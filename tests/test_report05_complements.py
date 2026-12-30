@@ -227,7 +227,7 @@ def test_verify_tables_checks_sparse_strata(recounted, tmp_path):
 
     # Only the stratum table is present. Every omitted table should register a failure.
     md = tmp_path / "REPORT.md"
-    md.write_text("""| Group | Yes twice | Unable | Care | Yes thrice | Unable | Care |
+    md.write_text("""| Group | Yes twice | Unable twice | Care twice | Yes three times | Unable three times | Care three times |
 | --- | --- | --- | --- | --- | --- | --- |
 | Moderna | 1 | 1 | 1 | 1 | 1 | 1 |
 | Other/unknown | 1 | 1 | 1 | 0 | 0 | 0 |
@@ -294,3 +294,55 @@ def test_verifier_null_pt_still_counts_as_other_active(bundle):
     with connect(bundle) as con:
         row = check_coding(con, bundle, {"myocarditis": ["Myocarditis"]})["myocarditis"]
     assert row["same"]["priority"]["other"] == 1
+
+
+SIX_MONTH_TABLE = """| 3-month answer | 6m Yes | 6m No | 6m Blank | 6m Missing | Baseline |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Yes | 2 | 0 | 0 | 0 | 2 |
+| No | 0 | 0 | 0 | 0 | 0 |
+| Blank | 0 | 0 | 0 | 1 | 1 |
+"""
+
+
+@pytest.mark.parametrize("markdown,expected_failure", [
+    pytest.param(SIX_MONTH_TABLE.replace("6m No | 6m Blank", "6m Blank | 6m No"),
+                 "r5.table.6m Yes", id="swapped-columns"),
+    pytest.param(SIX_MONTH_TABLE.replace("Yes | 2", "Yes | 9") + "\n" + SIX_MONTH_TABLE,
+                 "r5.duplicate_headers", id="incorrect-duplicate-first"),
+    pytest.param(SIX_MONTH_TABLE + "\n" + SIX_MONTH_TABLE,
+                 "r5.duplicate_headers", id="identical-duplicate"),
+    pytest.param("", "r5.table.6m Yes", id="missing-table"),
+    pytest.param(SIX_MONTH_TABLE + "\n| Other | Extra |\n| --- | --- |\n| A | 1 |\n",
+                 "r5.additional_tables", id="extra-table"),
+    pytest.param(SIX_MONTH_TABLE.replace("3-month answer", "Other") + "\n" + SIX_MONTH_TABLE,
+                 "r5.additional_tables", id="same-second-column"),
+])
+def test_verify_tables_rejects_header_changes(recounted, tmp_path, markdown, expected_failure):
+    from validate.report05 import verify_tables
+    from validate.verify_reports import Verifier
+
+    def failures(text):
+        md = tmp_path / "REPORT.md"
+        md.write_text(text, encoding="utf-8")
+        v = Verifier()
+        verify_tables(v, recounted, md)
+        return set(v.failed)
+
+    # Ignore failures for the other twelve tables absent from this synthetic report.
+    control = failures(SIX_MONTH_TABLE)
+    assert not any(expected_failure in message for message in control)
+    assert any(expected_failure in message for message in failures(markdown) - control)
+
+
+def test_repeat_care_sensitivity_preserves_distinct_responses(bundle):
+    from validate.report05 import connect, repeat_care_sensitivity
+
+    # Changing just one field outside the survey key must preserve a second report.
+    write(bundle, "vsafe_health_checkins", COLS + " fever", [
+        (*survey("a", 3), "No"), (*survey("a", 3), "No"),
+        (*survey("b", 3), "No"), (*survey("b", 3), "Yes"),
+        (*survey("c", 3, impact=None), "Yes"), (*survey("c", 3, impact=None), "Yes"),
+        (*survey("unlinked", 3), "No"), (*survey("unlinked", 3), "No"),
+    ])
+    with connect(bundle) as con:
+        assert repeat_care_sensitivity(con) == (1, 1)
