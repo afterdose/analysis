@@ -1,5 +1,6 @@
 """Independent aggregate recounts for Section 5. Only the marker vocabulary is shared."""
 from pathlib import Path
+import re
 
 
 def connect(tdir):
@@ -207,6 +208,22 @@ def check_transitions(con):
     return out
 
 
+def repeat_care_sensitivity(con):
+    """Count excess identical main-file care rows and people with multiple distinct rows."""
+    return con.execute("""
+        WITH distinct_rows AS (
+            SELECT *, count(*) AS copies
+            FROM health_checkins WHERE health_impact ILIKE '%get care%'
+            GROUP BY ALL
+        ), per_person AS (
+            SELECT registrant_code, sum(copies - 1) AS excess, count(*) AS responses
+            FROM distinct_rows SEMI JOIN registrants USING (registrant_code)
+            GROUP BY registrant_code
+        )
+        SELECT coalesce(sum(excess), 0), count(*) FILTER (responses > 1) FROM per_person
+    """).fetchone()
+
+
 def check_waterfall(con):
     """Count inclusive sets separately and subtract higher tiers to partition people."""
     registered = con.execute("SELECT count(*) FROM registrants").fetchone()[0]
@@ -319,14 +336,27 @@ def recount(tdir, targets):
 def verify_tables(v, counts, path):
     """Match the displayed rows, including rounded percentages, to independent counts."""
     tables = {}
-    for paragraph in path.read_text(encoding="utf-8").split("\n\n"):
-        if paragraph.startswith("| "):
-            rows = [[cell.strip() for cell in line.strip("|").split("|")] for line in paragraph.splitlines()]
-            tables[rows[0][1]] = rows[2:]
+    duplicates = 0
+    for paragraph in re.split(r"\n[ \t]*\n", path.read_text(encoding="utf-8")):
+        lines = paragraph.strip().splitlines()
+        if len(lines) < 2 or "|" not in lines[0]:
+            continue
+        rows = [[cell.strip() for cell in line.strip().removeprefix("|").removesuffix("|").split("|")]
+                for line in lines]
+        if len(rows[0]) != len(rows[1]) or not all(re.fullmatch(r":?-+:?", cell) for cell in rows[1]):
+            continue
+        header = tuple(rows[0])
+        if header in tables:
+            duplicates += 1
+        else:
+            tables[header] = rows[2:]
+    v.check_eq("r5.duplicate_headers", duplicates, 0)
 
     def check(header, rows):
+        # Consume each required header once. Any remaining table is unexpected.
+        actual = tables.pop(header, None)
         expected = [[f"{cell:,}" if isinstance(cell, int) else cell for cell in row] for row in rows]
-        v.check_eq(f"r5.table.{header}", header in tables and sorted(tables.pop(header)) == sorted(expected), True)
+        v.check_eq(f"r5.table.{header[1]}", actual is not None and sorted(actual) == sorted(expected), True)
 
     def percent(n, base):
         return f"{n / base:.2%}" if base else "—"
@@ -344,12 +374,16 @@ def verify_tables(v, counts, path):
         categories = ("adjacent", "history", "symptom")
         partition.append([name, *[same["markers"][k] for k in categories],
                           *[same["priority"][k] for k in (*categories, "other", "inactive_only", "none")]])
-    check("Strict", gaps)
-    check("Any adjacent", partition)
+    check(("AESI", "Strict", "Gap", "Same", "Zero on same", "Any", "Inactive target",
+           "Leading alternatives (people)"), gaps)
+    check(("AESI", "Any adjacent", "Any history", "Any symptom", "Adjacent first", "History next",
+           "Symptom next", "Other active", "Inactive only", "None"), partition)
 
     follow = counts["longitudinal"]
-    check("Rows", [[m+" months", f["rows"], f["blank"], f["health_now"], f["health_now_if_blank"]]
-                   for m, f in follow["fields"].items() if m.isdigit()])
+    check(("Form", "Rows", "Attribution blank", "Health now populated",
+           "Health now populated among blanks"),
+          [[m+" months", f["rows"], f["blank"], f["health_now"], f["health_now_if_blank"]]
+           for m, f in follow["fields"].items() if m.isdigit()])
     primary = follow["primary"]
     states = ("Yes", "No", "Blank", "Missing")
 
@@ -359,24 +393,33 @@ def verify_tables(v, counts, path):
         return sum(n for key, n in paths.items()
                    if all(include(x, y) for x, y in zip((a, b, c), key.split("/"))))
 
-    check("6m Yes", [[a, *[total(a, b) for b in states], total(a)] for a in states[:3]])
-    check("Baseline", [[a or "All", total(a), total(a, "*"), total(a, "Missing"), total(a, None, "*"),
-                        total(a, "Missing", "*"), total(a, "*", "*"), total(a, "*", "Missing")]
-                       for a in (*states[:3], None)])
-    check("12m Yes", [[f"{a} → {b}", *[total(a, b, c) for c in states]]
-                      for a in states[:3] for b in states[:3]])
-    check("Baseline (people)", [
-        [label, total(paths=data), total(None, "*", paths=data), total(None, "*", "*", paths=data),
-         total("Yes", paths=data), total("Yes", "Yes", paths=data), total("Yes", "Yes", "Yes", paths=data)]
-        for label, data in (("Primary", primary["paths"]), ("Wider", follow["wider"]["paths"]),
-                            ("Full 400-day opportunity", primary["full_opportunity_paths"]))])
+    check(("3-month answer", "6m Yes", "6m No", "6m Blank", "6m Missing", "Baseline"),
+          [[a, *[total(a, b) for b in states], total(a)] for a in states[:3]])
+    check(("3-month answer", "Baseline", "At 6m", "Missing 6m", "At 12m", "Returned after missing 6m",
+           "All three", "Lost after 6m"),
+          [[a or "All", total(a), total(a, "*"), total(a, "Missing"), total(a, None, "*"),
+            total(a, "Missing", "*"), total(a, "*", "*"), total(a, "*", "Missing")]
+           for a in (*states[:3], None)])
+    check(("3m → 6m", "12m Yes", "12m No", "12m Blank", "12m Missing"),
+          [[f"{a} → {b}", *[total(a, b, c) for c in states]]
+           for a in states[:3] for b in states[:3]])
+    check(("Definition", "Baseline (people)", "3m + 6m", "All three", "3m Yes", "Yes twice",
+           "Yes three times"),
+          [[label, total(paths=data), total(None, "*", paths=data), total(None, "*", "*", paths=data),
+            total("Yes", paths=data), total("Yes", "Yes", paths=data), total("Yes", "Yes", "Yes", paths=data)]
+           for label, data in (("Primary", primary["paths"]), ("Wider", follow["wider"]["paths"]),
+                               ("Full 400-day opportunity", primary["full_opportunity_paths"]))])
     repeat = primary["repeat"]
-    check("People", [[label, d["n"], *[rate(d[k], d["n"]) for k in ("unable","care","visit")]]
-                     for label, d in (("3 + 6 months", repeat["pair"]["overall"]),
-                                      ("3 + 6 + 12 months", repeat["triple"]["overall"]))])
-    check("Yes twice", [[label, *[repeat[period][dim].get(label, {}).get(k, 0) for period in ("pair","triple")
-                                   for k in ("n","unable","care")]]
-                        for dim in ("manufacturer","sex","age") for label in repeat["pair"][dim]])
+    check(("Yes at every wave", "People", "Unable every time", "Care every time",
+           "Visit type every time"),
+          [[label, d["n"], *[rate(d[k], d["n"]) for k in ("unable","care","visit")]]
+           for label, d in (("3 + 6 months", repeat["pair"]["overall"]),
+                            ("3 + 6 + 12 months", repeat["triple"]["overall"]))])
+    check(("Group", "Yes twice", "Unable twice", "Care twice", "Yes three times",
+           "Unable three times", "Care three times"),
+          [[label, *[repeat[period][dim].get(label, {}).get(k, 0) for period in ("pair","triple")
+                    for k in ("n","unable","care")]]
+           for dim in ("manufacturer","sex","age") for label in repeat["pair"][dim]])
     v.check_eq("r5.repeated_yes_denominators", (total("Yes","*"), total("Yes","Yes","*")), (34633, 7735))
     v.check_eq("r5.retained_percent", percent(total("Yes","Yes","Yes"), total("Yes","Yes","*")), "63.74%")
 
@@ -388,20 +431,24 @@ def verify_tables(v, counts, path):
         for base in ("registered","respondents"):
             waterfall.append([f"{label} / {base}", *[
                 rate(d[metric] if metric else d["care"]-d["specified"], d[base]) for d in cohorts]])
-    check("Main file", waterfall)
+    check(("Measure", "Main file", "Main + under-three"), waterfall)
     tiers = []
     for k, label in [("hospital", "Hospitalization"), ("emergency", "Emergency department"),
                      ("outpatient", "Outpatient or urgent care"), ("telehealth", "Telehealth, virtual or email"),
                      ("unspecified", "Care with no type anywhere")]:
         tiers.append([label, *[d["tiers"][k] for d in cohorts],
                       *[main["inclusive"].get(k, {}).get(col, "—") for col in ("people","rows")]])
-    check("Highest, main", tiers + [["Partition total", main["care"], combined["care"], "—", "—"]])
-    check("Care-positive check-ins", [
-        [label, h["care_rows"], percent(h["care_rows"], main["care_rows"]), h["people"]]
-        for k, label in [("week1","First week"), ("weeks2_6","Weeks 2–6"), ("3m","Month 3"),
-                         ("6m","Month 6"), ("12m","Month 12")] for h in [main["horizons"][k]]])
-    check("Care reporters", [[label, d["care"], d["care"]-d["repeat"], rate(d["repeat"], d["care"])]
-                             for dim in ("manufacturer","age") for label, d in main[dim].items()])
+    check(("Level", "Highest, main", "Highest, combined", "Inclusive people, main",
+           "Inclusive rows, main"),
+          tiers + [["Partition total", main["care"], combined["care"], "—", "—"]])
+    check(("Scheduled horizon", "Care-positive check-ins", "Share of care rows",
+           "People within horizon"),
+          [[label, h["care_rows"], percent(h["care_rows"], main["care_rows"]), h["people"]]
+           for k, label in [("week1","First week"), ("weeks2_6","Weeks 2–6"), ("3m","Month 3"),
+                            ("6m","Month 6"), ("12m","Month 12")] for h in [main["horizons"][k]]])
+    check(("Group", "Care reporters", "One check-in", "Two or more (% of group)"),
+          [[label, d["care"], d["care"]-d["repeat"], rate(d["repeat"], d["care"])]
+           for dim in ("manufacturer","age") for label, d in main[dim].items()])
     v.check_eq("r5.additional_tables", len(tables), 0)
     v.check_eq("r5.late_care", main["care"]-main["through_june_2022"], 14952)
     v.check_eq("r5.monthly_care", sum(main["horizons"][k]["care_rows"] for k in ("3m","6m","12m")), 546027)

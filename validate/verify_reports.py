@@ -31,7 +31,7 @@ from scipy import stats
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from pipeline.analyze_czech_report04 import compute_report04_metrics
 from pipeline.paths import STAGING_DIR
-from validate.report05 import compare, recount, verify_tables
+from validate.report05 import compare, connect as connect_report05, recount, repeat_care_sensitivity, verify_tables
 from pipeline.stats_utils import conditional_dispersion, partial_correlation, poisson_dispersion
 from pipeline.finalize_aesi_adjudication import wilson_ci
 from pipeline.reconcile_call_center_cp1252 import reconcile
@@ -1376,6 +1376,11 @@ def verify_report_05(v: Verifier, tdir: str, targets):
         v.check_eq(f"r5.{key}.tiers", sum(row["tiers"].values()), row["care"])
         v.check_eq(f"r5.{key}.horizons", sum(r["care_rows"] for r in row["horizons"].values()), row["care_rows"])
         v.check_eq(f"r5.{key}.unpaired", row["visit_without_care_rows"], 0)
+    with connect_report05(tdir) as con:
+        v.check_eq("r5.main.checkin_columns", len(con.table("health_checkins").columns), 31)
+        duplicates, repeat = repeat_care_sensitivity(con)
+        v.check_eq("r5.main.duplicate_care_rows", duplicates, 35)
+        v.check_eq("r5.main.repeat_distinct_rows", repeat, 172175)
     if REPORTS.is_dir():
         compare(v, "r5.aggregate", counts, report_table("report05_complements_summary"))
         report_md = REPORTS.parent / "05-meddra-crosswalk-longitudinal-persistence-and-care-waterfall" / "REPORT.md"
