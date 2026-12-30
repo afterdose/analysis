@@ -1,0 +1,225 @@
+{
+  "bundle_name": "vsafe-vaers-mzcr",
+  "vaers_published_update_date": "2026-12-04",
+  "vaers_processed_as_of_date": "2026-11-27",
+  "generated_at": "2026-12-30T15:39:06Z",
+  "tables": {
+    "tables/vsafe_registrants.parquet": {
+      "rows": 10094310,
+      "size_bytes": 107396733,
+      "sha256": "0ee94e20f6e9d9fb76db45e8b9a2ce49493d5fd14c6570762334c68ac6bf0e80"
+    },
+    "tables/vsafe_race_ethnicity.parquet": {
+      "rows": 8933184,
+      "size_bytes": 87331078,
+      "sha256": "7c97e184d76ddd11aac620997b7c7fcf867265113272373ebc8b3f09518690ba"
+    },
+    "tables/vsafe_vaccinations.parquet": {
+      "rows": 20140862,
+      "size_bytes": 117320297,
+      "sha256": "d9c3c47f5e9be63a3745d2170bfd826c9eaca7af46ac0b942bf4fa49c2e7a6f3"
+    },
+    "tables/vsafe_health_checkins.parquet": {
+      "rows": 144856043,
+      "size_bytes": 1087715971,
+      "sha256": "976abf05c8d00bd0da75f269a502f07533950cbad3595e61c6c762e46e3799c5"
+    },
+    "tables/vsafe_health_checkins_u3.parquet": {
+      "rows": 116294,
+      "size_bytes": 3141208,
+      "sha256": "696c2750b09c498ca33ce2ffa7a18b826e68122497ce88e3162f0ea256ef4805"
+    },
+    "tables/vsafe_pregnancy_registry.parquet": {
+      "rows": 79265,
+      "size_bytes": 2114245,
+      "sha256": "432dbd199a18e3f1dad682b44ceb647d753af9c63fd893737d39db6f7257e8a0"
+    },
+    "tables/vsafe_call_center_reports.parquet": {
+      "rows": 1606548,
+      "size_bytes": 20605852,
+      "sha256": "928020864a3144d47590db99bfccd78abbe1a153b48ab16240a410802a24cea9"
+    },
+    "tables/vsafe_call_center_gdit.parquet": {
+      "rows": 1605019,
+      "size_bytes": 23102884,
+      "sha256": "447e44affa7a575229c948d26e02885c691e841bc28e0eca509be6b1e7a962bc"
+    },
+    "tables/vsafe_meddra_202109.parquet": {
+      "rows": 8815237,
+      "size_bytes": 188798836,
+      "sha256": "044135df7f399a219ecb630a9d7f04492a09352bb7db337003e536c0aac66d0d"
+    },
+    "tables/vsafe_meddra_202304.parquet": {
+      "rows": 8037844,
+      "size_bytes": 174654338,
+      "sha256": "44a9eec2032221ae37dcd028475e1e403d7e6a5dada4a64d17e49336336f9290"
+    },
+    "tables/vsafe_meddra_202411.parquet": {
+      "rows": 14134779,
+      "size_bytes": 289748468,
+      "sha256": "707e1d644107a298c6d4d21cb51c7c869e4b99e0ab3e8aac4e154237e9dfb18c"
+    },
+    "tables/vsafe_nlp_symptom_lookup.parquet": {
+      "rows": 4365859,
+      "size_bytes": 103652578,
+      "sha256": "51e4e963b0ccae582f03ada90b48c716a0952585d140f07d8eafa2d4248bf976"
+    },
+    "tables/vsafe_survivorship_cohorts.parquet": {
+      "rows": 7139267,
+      "size_bytes": 66627415,
+      "sha256": "02416778f5da03a90d12b75017bc413eec450513e11b0b1f62974419b2720b29"
+    },
+    "tables/vaers_covid_data.parquet": {
+      "rows": 1061454,
+      "size_bytes": 368806284,
+      "sha256": "835d0df6911a615e04e3be27425a80a7196dbcd7599e9022827f6a54862cb9d0"
+    },
+    "tables/vaers_covid_vax.parquet": {
+      "rows": 1124580,
+      "size_bytes": 11954025,
+      "sha256": "2e25ad8f2ceaa29620cf6f318ffa6e86cc6aa176865758dc9955e3848ecf17af"
+    },
+    "tables/vaers_covid_symptoms.parquet": {
+      "rows": 1434319,
+      "size_bytes": 14983464,
+      "sha256": "fcef66fbe2171916acc7ffdb9b2c1f589ea58ca5cf1551abe965024c2817157e"
+    },
+    "tables/vaers_lot_analysis_clean.parquet": {
+      "rows": 12393,
+      "size_bytes": 216102,
+      "sha256": "6c746b15e422f10ed0c081334c0a93363c34ea4d1548f55d3a2e82d6faa420db"
+    },
+    "tables/vaers_lot_deployment_map.parquet": {
+      "rows": 12393,
+      "size_bytes": 303431,
+      "sha256": "a08e9fd94e860e6a9a2c3df6ee21be5f1101052a434f2424f6f3b84fda7e50ac"
+    },
+    "tables/us_foia_lot_shipments.parquet": {
+      "rows": 474,
+      "size_bytes": 14910,
+      "sha256": "93660a98ad26cb1c07ce01ed43f8ce2280073b82ef610c0fd990f95479d69e49"
+    },
+    "tables/us_foia_zip3_lot_shipments.parquet": {
+      "rows": 260287,
+      "size_bytes": 1072394,
+      "sha256": "971afb2fbfc6f50d11b9764eccfc273bfbd688fb3b4cad151273508ba5804a1c"
+    },
+    "tables/us_foia_dated_zip3_lot_shipments.parquet": {
+      "rows": 297380,
+      "size_bytes": 900922,
+      "sha256": "1a339add170d53d1e981425ae4e98335fca829470b8c90bffd15b61f6970fe31"
+    },
+    "tables/bridge_a_linkage_tiers_summary.parquet": {
+      "rows": 9,
+      "size_bytes": 4564,
+      "sha256": "c131b5baa565044f05a34926db582411b2cc1ab79bcc626335ba3cf317f3b231"
+    },
+    "tables/bridge_a_followup_quartile_summary.parquet": {
+      "rows": 16,
+      "size_bytes": 4939,
+      "sha256": "7ad144d260bb05c91f0a96e87b6d08724d7590aa8373e7047c338263edbc745a"
+    },
+    "tables/bridge_a_partial_correlations_summary.parquet": {
+      "rows": 8,
+      "size_bytes": 10616,
+      "sha256": "747e25ada0ceb97192788eeffb777c4f99ca7120900c78bde6925dba55a37413"
+    },
+    "tables/bridge_b_state_week_cells.parquet": {
+      "rows": 2077,
+      "size_bytes": 70263,
+      "sha256": "5b2f997c54fd7e80e47b66ef2e3df94576b7ed186ad512d64895f13195fd4dab"
+    },
+    "tables/bridge_c_us_lots_with_denominators.parquet": {
+      "rows": 474,
+      "size_bytes": 42705,
+      "sha256": "e5f9887acc697d30eab0311b5f5adaeb074d39419ecaf5f6fd86d0bba85e7d7d"
+    },
+    "tables/czech_mzcr_population_2024_01.parquet": {
+      "rows": 12597668,
+      "size_bytes": 60596160,
+      "sha256": "af579d06d20c3906b496a4d134af11c18195b33efdc421bae59ba1d4d3ac55e2"
+    },
+    "tables/vsafe_aesi_person_summary.parquet": {
+      "rows": 20,
+      "size_bytes": 11061,
+      "sha256": "da43117e1a1cf836a8c886fdbd73e0874b2abdada3a8a3b561546ddb69b407cd"
+    },
+    "tables/vsafe_aesi_registrants_by_term.parquet": {
+      "rows": 67329,
+      "size_bytes": 1000454,
+      "sha256": "687962c3d0b12e542d53ca7b906968492c5199ae950a37fe7c95d59386eeae86"
+    },
+    "tables/vsafe_aesi_adjudication_decisions.parquet": {
+      "rows": 88792,
+      "size_bytes": 3997988,
+      "sha256": "bf56837bb0a3e6c38bcc4eef94ecf2960a026404184257708e6ee70d070a9f78"
+    }
+  },
+  "shards": {
+    "tables/vsafe_free_text_scored_redacted/10th_interim.parquet": {
+      "rows": 741138,
+      "size_bytes": 31437253,
+      "sha256": "964c578116e6cf4db9ac720113e55659389fc0ad52f79113804f1cd7af6c04ec"
+    },
+    "tables/vsafe_free_text_scored_redacted/11th_interim.parquet": {
+      "rows": 753027,
+      "size_bytes": 33608552,
+      "sha256": "a518c021b642480164229a8155095e082e2b1b5c0bd05a54119fe23ac1e95aca"
+    },
+    "tables/vsafe_free_text_scored_redacted/12th_final.parquet": {
+      "rows": 499635,
+      "size_bytes": 21565804,
+      "sha256": "baf795bbbf92ece85a51f10279758bf989fa3a63f30bd90a0e5bae9cc55e26a4"
+    },
+    "tables/vsafe_free_text_scored_redacted/12th_final_under3.parquet": {
+      "rows": 16189,
+      "size_bytes": 485262,
+      "sha256": "3535077392817fabfcd068f65156e901c379cfe6c18a3eb02503da257d5c636e"
+    },
+    "tables/vsafe_free_text_scored_redacted/1st_interim.parquet": {
+      "rows": 372543,
+      "size_bytes": 14501818,
+      "sha256": "367a4303a8512ed0c5bd270dfba48f7c8aa43d146fb4843234c87b6d0c86a8dc"
+    },
+    "tables/vsafe_free_text_scored_redacted/2nd_interim.parquet": {
+      "rows": 368079,
+      "size_bytes": 15450210,
+      "sha256": "8e94ba219644e6c69c8146bec7e7247388744002f926a26bfb4ff902e6dbb983"
+    },
+    "tables/vsafe_free_text_scored_redacted/3rd_interim_revised.parquet": {
+      "rows": 368820,
+      "size_bytes": 15510395,
+      "sha256": "c6a80694a86df9ba3ec97b0f164b073b4526cbe678a3c440944a992ab8652929"
+    },
+    "tables/vsafe_free_text_scored_redacted/4th_interim.parquet": {
+      "rows": 614812,
+      "size_bytes": 26356805,
+      "sha256": "77760a1db6eb35929b842f3f1cc19dad9485c61604d5794a61c3af0a3e221e48"
+    },
+    "tables/vsafe_free_text_scored_redacted/5th_interim.parquet": {
+      "rows": 568176,
+      "size_bytes": 24374048,
+      "sha256": "c80cef5bc8389e1bd27d98df59eb984a251f66675514569379a8d7595a101e41"
+    },
+    "tables/vsafe_free_text_scored_redacted/6th_interim.parquet": {
+      "rows": 575444,
+      "size_bytes": 24681025,
+      "sha256": "dd7a42bbf2b219d0eb7c36731b70e0d9b226be31d38544bb1593f3dbdab5b3ba"
+    },
+    "tables/vsafe_free_text_scored_redacted/7th_interim.parquet": {
+      "rows": 719432,
+      "size_bytes": 31224516,
+      "sha256": "39b27dd8bb0377c6ef3e83a463743fc08f03923d8b94f11714008ee16f0116e4"
+    },
+    "tables/vsafe_free_text_scored_redacted/8th_interim.parquet": {
+      "rows": 745847,
+      "size_bytes": 33769827,
+      "sha256": "8e75fb39b6cb2050db4366d08af5fc03ddbe0b5733e6a15f7c8214394fae9c13"
+    },
+    "tables/vsafe_free_text_scored_redacted/9th_interim.parquet": {
+      "rows": 752969,
+      "size_bytes": 35534362,
+      "sha256": "fa5a0134fc80b632f18b0a7b70be487267d99a3e05afe6e04df134c03165fc08"
+    }
+  }
+}

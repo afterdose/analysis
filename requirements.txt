@@ -1,0 +1,9 @@
+duckdb
+huggingface-hub>=0.17
+numpy
+openai
+openpyxl
+pandas>=2.0
+pyarrow>=14.0
+pytest
+scipy>=1.11

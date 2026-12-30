@@ -1,0 +1,1101 @@
+text,count,n_registrants,frequency_band,source,symptoms_json,covid_infection,pregnancy,healthcare_event,conditions_mentioned,attributed_other_cause,text_length
+"not pain, but brief soreness at injection site early this morning",1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,65
+"chills, body aches on 1/20",1,1,count_1,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,26
+abnormal breast mammagram,1,1,count_1,llm,"[{""term"": ""other"", ""raw"": ""abnormal breast mammogram"", ""category"": ""reproductive""}]",False,False,,[],False,25
+seasonally allergies. runny nose. sneezing. itchy eyes.,1,1,count_1,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}, {""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,"[{""condition"": ""seasonal allergies"", ""onset"": ""existing""}]",False,55
+"gaseous, upper abdomen discomfort",1,1,count_1,llm,"[{""term"": ""bloating"", ""category"": ""gastrointestinal""}, {""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}]",False,False,,[],False,33
+feels sour around  the area after 10 minutes,1,1,count_1,llm,"[{""term"": ""other"", ""raw"": ""feels sour around the area"", ""category"": ""injection_site""}]",False,False,,[],False,44
+eye lids are swollen and docs cant find anything specific. taking claritin for it,1,1,count_1,llm,"[{""term"": ""eye swelling"", ""category"": ""ophthalmological""}]",False,False,,[],False,81
+"contracted covid on july 18, 2022.  took a round of paxlovid & have fully recovered except for lingering fatigue.",1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",True,False,,[],False,113
+runny nose/ head cold?,1,1,count_1,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""other"", ""raw"": ""head cold"", ""category"": ""respiratory""}]",False,False,,[],False,22
+chalazia,1,1,count_1,llm,"[{""term"": ""other"", ""raw"": ""chalazia"", ""category"": ""ophthalmological""}]",False,False,,[],False,8
+pain to underarm on side where shot given,1,1,count_1,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,41
+"scratchy throat/ may just be allergies, though",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,46
+tender armpit on injection site side,1,1,count_1,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,36
+lymph nodes are still swollen. under left arm pit is swollen.,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,61
+brain fog difficulty retrieving words names etc,1,1,count_1,llm,"[{""term"": ""brain fog"", ""category"": ""neurological""}, {""term"": ""cognitive impairment"", ""category"": ""neurological""}]",False,False,,[],False,47
+my arm is getting worde,1,1,count_1,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,23
+i have some food intolerances so duares is not unusual for me,1,1,count_1,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,"[{""condition"": ""food intolerances"", ""onset"": ""existing""}]",True,61
+"acupuncture to aid health before i have a reaction of hives & facial swelling, which is what happened after the first shot.",1,1,count_1,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}, {""term"": ""facial swelling"", ""category"": ""allergic""}]",False,False,,[],False,123
+aching sore arm at injection site,1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,33
+bruising and bump at injection location.  i still have s rash on my upper right arm.,1,1,count_1,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}, {""term"": ""injection site lump"", ""category"": ""injection_site""}, {""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,84
+"extreme fatigue, cold sweats, chills, body and muscle aches, pain at both vaccine sites, neuropathy and hypersensitivity of entire body, headaches",1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""sweating"", ""category"": ""systemic""}, {""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""injection site pain"", ""category"": ""injection_site""}, {""term"": ""nerve pain"", ""category"": ""neurological""}, {""term"": ""other"", ""raw"": ""hypersensitivity of entire body"", ""category"": ""neurological""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,146
+"fatigue, chills, low grade fever, myalgias the day following the 2nd injection",1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,78
+knot under armpit that injection was given.,1,1,count_1,llm,"[{""term"": ""injection site lump"", ""category"": ""injection_site""}]",False,False,,[],False,43
+my knee has been really swollen with no known injury and no pain. could just be getting old.,1,1,count_1,llm,"[{""term"": ""joint swelling"", ""category"": ""musculoskeletal""}]",False,False,,[],True,92
+about a week ago my arm started itching   it was a bit sore. it felt hard & quite warm at the injection site this was a week after the injection.  this lasted about 3 or 4 days. seems fine now,1,1,count_1,llm,"[{""term"": ""injection site itching"", ""category"": ""injection_site""}, {""term"": ""injection site pain"", ""category"": ""injection_site""}, {""term"": ""injection site lump"", ""category"": ""injection_site""}, {""term"": ""injection site warmth"", ""category"": ""injection_site""}]",False,False,,[],False,192
+mild cough & mild runny nose,1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,28
+drinking rum!,1,1,count_1,llm,[],False,False,,[],False,13
+recurring headaches that i never had before,1,1,count_1,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,43
+"occasional sniffles, sore throat. probably common cold.",1,1,count_1,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""common cold"", ""onset"": ""new""}]",False,55
+r eye vision issue-likely due to age/known condition,1,1,count_1,llm,"[{""term"": ""vision loss"", ""category"": ""ophthalmological""}]",False,False,,[],True,52
+lymph node under collar bone is enlarged and hard. has been there since second vaccine.,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,87
+i have not had my menses cycle since the shot,1,1,count_1,llm,"[{""term"": ""missed period"", ""category"": ""reproductive""}]",False,False,,[],False,45
+extreme soaking sweating during the night,1,1,count_1,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,41
+i've notived in the mornings i wake up in sweat,1,1,count_1,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,47
+my arm  have soreness,1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,21
+getting random whiffs of a burning smell or cigarette smoke smell like i did after my second dose,1,1,count_1,llm,"[{""term"": ""parosmia"", ""category"": ""sensory""}]",False,False,,[],False,97
+sore left foot (heel area). sporadic.,1,1,count_1,llm,"[{""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,37
+swelling of my lymph nodes in my left armpit. injection was left arm,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,68
+"2nd right toe still red, left leg bruised (top, inner area), left knee a little swollen, left ankle and area tender, swollen. nurse recommended aspirin.",1,1,count_1,llm,"[{""term"": ""skin discoloration"", ""category"": ""dermatological""}, {""term"": ""bruising"", ""category"": ""dermatological""}, {""term"": ""joint swelling"", ""category"": ""musculoskeletal""}, {""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,152
+shortness of breath and faster heart rate,1,1,count_1,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}, {""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,41
+"sometimes inhave tingling in my arms, not a bug deal.",1,1,count_1,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,53
+covid infection in jan 2022,1,1,count_1,llm,[],True,False,,[],False,27
+"probably unrelated to vaccine but, eye has been twitching daily for last 10 days.",1,1,count_1,llm,"[{""term"": ""muscle twitching"", ""category"": ""musculoskeletal""}]",False,False,,[],True,81
+"i have tearing eyes, runny nose, slight sore throat, thick grayish mucous expectorant, headache near my eyes. no fever.",1,1,count_1,llm,"[{""term"": ""watery eyes"", ""category"": ""ophthalmological""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""chest congestion"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,119
+heavy menstrual issues,1,1,count_1,llm,"[{""term"": ""heavy periods"", ""category"": ""reproductive""}]",False,False,,[],False,22
+get tired by late afternoon.,1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,28
+could not get warm overnight while sleeping. did not have chills but could not get warm.,1,1,count_1,llm,"[{""term"": ""chills"", ""category"": ""systemic""}]",False,False,,[],False,88
+"exhaustion, runny nose, cough, nausea",1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,37
+vertigo and increased allergy symptoms; fever after the bivalent booster/flu shot,1,1,count_1,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}, {""term"": ""allergic reaction"", ""category"": ""allergic""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,81
+"shoulder pain, unable to lift arm over head at times.",1,1,count_1,llm,"[{""term"": ""shoulder pain"", ""category"": ""musculoskeletal""}, {""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,53
+"heart palpitations, irregular heartbeat.",1,1,count_1,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}, {""term"": ""irregular heartbeat"", ""category"": ""cardiac""}]",False,False,,[],False,40
+"cellulitis/lymphedema in left leg ot, office visits",1,1,count_1,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,doctor_visit,"[{""condition"": ""cellulitis"", ""onset"": ""new""}, {""condition"": ""lymphedema"", ""onset"": ""new""}]",False,51
+"bronkitus, chills",1,1,count_1,llm,"[{""term"": ""chills"", ""category"": ""systemic""}]",False,False,,"[{""condition"": ""bronchitis"", ""onset"": ""new""}]",False,17
+"i got my menstrual period after not having a period for about 12-14 months. i am 57 years old, and i thought that i was in menopause. scheduled an appointment with my ob/gyn",1,1,count_1,llm,"[{""term"": ""missed period"", ""category"": ""reproductive""}]",False,False,doctor_visit,[],False,173
+bursa is inflamed.,1,1,count_1,llm,"[{""term"": ""joint swelling"", ""category"": ""musculoskeletal""}]",False,False,,"[{""condition"": ""bursitis"", ""onset"": ""new""}]",False,18
+i believe the diarrhea is due to a super spicy burrito rather than the vaccine.,1,1,count_1,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],True,79
+still some dizziness and a little bit more of seizure activity,1,1,count_1,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""seizure"", ""category"": ""neurological""}]",False,False,,[],False,62
+high glucose on a health screening,1,1,count_1,llm,"[{""term"": ""elevated blood sugar"", ""category"": ""metabolic""}]",False,False,,[],False,34
+my left side (where i had the injection) was more sore than my right side!,1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,74
+flu like symptoms. diarrhea extreme fatigue pain in abdomen,1,1,count_1,llm,"[{""term"": ""flu-like symptoms"", ""category"": ""systemic""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}]",False,False,,[],False,59
+sore arm feels heavy,1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}, {""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+"also had uti-like symptoms, so may be related to that",1,1,count_1,llm,"[{""term"": ""dysuria"", ""category"": ""urinary""}]",False,False,,"[{""condition"": ""urinary tract infection"", ""onset"": ""unclear""}]",False,53
+"running eye, sniffles",1,1,count_1,llm,"[{""term"": ""watery eyes"", ""category"": ""ophthalmological""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,21
+incredible non stop  tension in back of neck..i sufferfrom ibs-ibd. very bad gastro-esophageal irritation and pain,1,1,count_1,llm,"[{""term"": ""neck pain"", ""category"": ""musculoskeletal""}, {""term"": ""acid reflux"", ""category"": ""gastrointestinal""}, {""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}]",False,False,,"[{""condition"": ""irritable bowel syndrome"", ""onset"": ""existing""}, {""condition"": ""inflammatory bowel disease"", ""onset"": ""existing""}]",False,114
+low grade temperature but feel hot,1,1,count_1,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""flushing"", ""category"": ""systemic""}]",False,False,,[],False,34
+coldsore was shingles reoccurrence. scratchy throat,1,1,count_1,llm,"[{""term"": ""cold sores"", ""category"": ""dermatological""}, {""term"": ""shingles"", ""category"": ""dermatological""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,51
+"was dx'd with rsv today, covid neg",1,1,count_1,llm,[],False,False,,"[{""condition"": ""respiratory syncytial virus"", ""onset"": ""new""}]",False,34
+"throat agitation, mild supresion in breathing",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,45
+i got covid around xmas,1,1,count_1,llm,[],True,False,,[],False,23
+blood pressure slightly elevated (140/94 vs 120/70 normal),1,1,count_1,llm,"[{""term"": ""blood pressure elevation"", ""category"": ""cardiac""}]",False,False,,[],False,58
+me regreso la comezon y un poco inchado el lugar de la vacuna pero ya mejoro hoy.,1,1,count_1,llm,"[{""term"": ""injection site itching"", ""category"": ""injection_site""}, {""term"": ""injection site swelling"", ""category"": ""injection_site""}]",False,False,,[],False,81
+had covid - contracted on 12/25/2021,1,1,count_1,llm,[],True,False,,[],False,36
+"soreness in right side of throat when swallowing, ringing in ears",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""tinnitus"", ""category"": ""audiological""}]",False,False,,[],False,65
+new: abnormal mammogram annual screening (left breast) requiring follow up exam (scheduled for 10/22/21),1,1,count_1,llm,[],False,False,doctor_visit,[],False,104
+nausea all the time dr visit in person,1,1,count_1,llm,"[{""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,doctor_visit,[],False,38
+"swollen throat, shakiness, weakness",1,1,count_1,llm,"[{""term"": ""throat swelling"", ""category"": ""allergic""}, {""term"": ""tremor"", ""category"": ""neurological""}, {""term"": ""weakness"", ""category"": ""systemic""}]",False,False,,[],False,35
+super mild bruise at injection site,1,1,count_1,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,35
+i contracted a virus that was presumed to be rsv. it developed into bronchitis. i had two negative covid tests of the more sensitive variety during my illness.,1,1,count_1,llm,[],False,False,,"[{""condition"": ""rsv"", ""onset"": ""new""}, {""condition"": ""bronchitis"", ""onset"": ""new""}]",False,159
+more energy today.  turning the corner.,1,1,count_1,llm,[],False,False,,[],False,39
+"dizziness, heavy chest",1,1,count_1,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""chest tightness"", ""category"": ""cardiac""}]",False,False,,[],False,22
+rash (hives) at injection site starting today,1,1,count_1,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}, {""term"": ""injection site redness"", ""category"": ""injection_site""}]",False,False,,[],False,45
+"bad head cold,had covid test, was negative",1,1,count_1,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,42
+ankles swelling. not sure related.,1,1,count_1,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],True,34
+"oral temperature of 99.8, accompanied by abdominal discomfort",1,1,count_1,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}]",False,False,,[],False,61
+fast heartbeat and higher blood pressure.,1,1,count_1,llm,"[{""term"": ""tachycardia"", ""category"": ""cardiac""}, {""term"": ""blood pressure elevation"", ""category"": ""cardiac""}]",False,False,,[],False,41
+sinus infection. on amoxicillin 875 mg 2x for 10 days doctor office,1,1,count_1,llm,[],False,False,doctor_visit,"[{""condition"": ""sinus infection"", ""onset"": ""new""}]",False,67
+had a reaction to a new medication,1,1,count_1,llm,"[{""term"": ""allergic reaction"", ""category"": ""allergic""}]",False,False,,[],True,34
+worsened my already poor balance,1,1,count_1,llm,"[{""term"": ""balance problems"", ""category"": ""neurological""}]",False,False,,[],False,32
+bloody emesis,1,1,count_1,llm,"[{""term"": ""hematemesis"", ""category"": ""gastrointestinal""}]",False,False,,[],False,13
+stress induced back issues,1,1,count_1,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],True,26
+"fatigue, congestion, runny nose, muscle aches",1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""chest congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,45
+swelling in armpit of same.arm where injection was given.,1,1,count_1,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""injection site swelling"", ""category"": ""injection_site""}]",False,False,,[],False,57
+"caught a head cold three weeks after i got the 2022 booster. congestion, cough. lasted about a week.",1,1,count_1,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,100
+i got my shot in my rt arm which hurts most of the time anyway because i need to have the shoulder replaced. that's why i chose that arm because it hurts all the time anyway.,1,1,count_1,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,"[{""condition"": ""shoulder replacement"", ""onset"": ""existing""}]",True,174
+getting a warm sensation underneath my left eye,1,1,count_1,llm,"[{""term"": ""injection site warmth"", ""category"": ""injection_site""}]",False,False,,[],False,47
+in ability to urinate,1,1,count_1,llm,"[{""term"": ""urinary retention"", ""category"": ""urinary""}]",False,False,,[],False,21
+"none today but chills qnd headache, spacey, on jan 15",1,1,count_1,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,53
+started feeling hot to the point where i needed a fan pointed directly on me at all times,1,1,count_1,llm,"[{""term"": ""hot flashes"", ""category"": ""systemic""}]",False,False,,[],False,89
+i did have a rash on my leg for a couple of days post vaccination,1,1,count_1,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,65
+"covid symptoms of sore throat, coughing ,aches, fatigue.",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",True,False,,[],False,56
+i feel a little tingly at hands and feet. i am also slightly tired although i wouldnt normally.,1,1,count_1,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,95
+i am going to be tested for covid on monday,1,1,count_1,llm,[],False,False,,[],False,43
+elevated white blood count levels. primary care provider,1,1,count_1,llm,[],False,False,doctor_visit,"[{""condition"": ""elevated white blood count"", ""onset"": ""unclear""}]",False,56
+pain in lymph node under arm on the side where she got the shot,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,63
+flushing on my face immediately following the vaccine that lasted about 60 minutes,1,1,count_1,llm,"[{""term"": ""flushing"", ""category"": ""systemic""}]",False,False,,[],False,82
+"racing heart, chest tightness, sore throat",1,1,count_1,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}, {""term"": ""chest tightness"", ""category"": ""cardiac""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,42
+to schedule,1,1,count_1,llm,[],False,False,,[],False,11
+period was due a couple days after my first dose. it was almost 2 weeks late. i am very regular and have never had a period be more than 2-3 days late. it was also more intense than usual.,1,1,count_1,llm,"[{""term"": ""missed period"", ""category"": ""reproductive""}, {""term"": ""heavy periods"", ""category"": ""reproductive""}]",False,False,,[],False,188
+numbness vaccinated arm,1,1,count_1,llm,"[{""term"": ""injection site numbness"", ""category"": ""injection_site""}]",False,False,,[],False,23
+barely able to stay awake with high blood pressure,1,1,count_1,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}, {""term"": ""blood pressure elevation"", ""category"": ""cardiac""}]",False,False,,[],False,50
+"my ptsd nightmares are more often, and im sleeping way more ever since the shot.",1,1,count_1,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}, {""term"": ""sleep disturbance"", ""category"": ""neurological""}]",False,False,,"[{""condition"": ""ptsd"", ""onset"": ""existing""}]",False,80
+"non vaccine related. had surgery on friday. non vaccine related, surgery",1,1,count_1,llm,[],False,False,surgery,[],True,72
+"day after, extreme weakness",1,1,count_1,llm,"[{""term"": ""weakness"", ""category"": ""systemic""}]",False,False,,[],False,27
+low blood pressure afib again,1,1,count_1,llm,"[{""term"": ""blood pressure drop"", ""category"": ""cardiac""}, {""term"": ""irregular heartbeat"", ""category"": ""cardiac""}]",False,False,,"[{""condition"": ""afib"", ""onset"": ""existing""}]",False,29
+round itchy spots on arms and legs.,1,1,count_1,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}, {""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,35
+feels like the lymph nodes in my armpit and side of my breast are inflamed on the side of injection,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""breast pain"", ""category"": ""reproductive""}]",False,False,,[],False,99
+"covid with fever, headache, cough, fatigue, body aches.",1,1,count_1,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",True,False,,[],False,55
+injection arm feel still sore tightness headache and  backpain.,1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}, {""term"": ""chest tightness"", ""category"": ""cardiac""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,63
+i got covid. tested positive on oct 16. mostly cough and congestion. was given paxlovid. tested negative on oct. 23. still have a nagging dry cough but slowly improving.,1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",True,False,,[],False,169
+for the last 3 days a slight temperature and bad headache and some stomach issues that i don't think we're my normal acid reflux / lpr. i took an at-home test it was negative,1,1,count_1,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}, {""term"": ""acid reflux"", ""category"": ""gastrointestinal""}]",False,False,,"[{""condition"": ""acid reflux"", ""onset"": ""existing""}]",True,174
+yesterday have muscle and body aches but today feeling better.,1,1,count_1,llm,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,62
+tightness and swelling under left eye,1,1,count_1,llm,"[{""term"": ""eye swelling"", ""category"": ""ophthalmological""}, {""term"": ""skin swelling"", ""category"": ""dermatological""}]",False,False,,[],False,37
+"not related to vaccine. prior condition. cancer related, gastritis, cyclical vomiting syndrome. although that does seem to have gotten worse. my gag reflex is basically on a trigger hair, when its never been this bad before.",1,1,count_1,llm,"[{""term"": ""vomiting"", ""category"": ""gastrointestinal""}]",False,False,,"[{""condition"": ""cancer"", ""onset"": ""existing""}, {""condition"": ""gastritis"", ""onset"": ""existing""}, {""condition"": ""cyclical vomiting syndrome"", ""onset"": ""existing""}]",True,224
+please note. swelling first noticed last evening after i'd filled out the vsafe and it wouldn't let me go back. swelling almost gone now,1,1,count_1,llm,"[{""term"": ""skin swelling"", ""category"": ""dermatological""}]",False,False,,[],False,136
+migraine headache lasting 18 hours,1,1,count_1,llm,"[{""term"": ""migraine"", ""category"": ""neurological""}]",False,False,,[],False,34
+extreme jittery feeling like i had 20 cups of coffee and burning sensation in my skin,1,1,count_1,llm,"[{""term"": ""tremor"", ""category"": ""neurological""}, {""term"": ""other"", ""raw"": ""burning sensation in my skin"", ""category"": ""dermatological""}]",False,False,,[],False,85
+persistent cough and minor chest pressure.,1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""chest tightness"", ""category"": ""cardiac""}]",False,False,,[],False,42
+"headache, fatigue, skin irritation (like itchy bug bites, but bugs seem unlikely source and doesn't seem contagious)",1,1,count_1,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,116
+"still have some fatigue going on. nothing has changed diet, daily activities, sleep etc etc. ever since the second vaccines side affects i still experience pretty moderate fatigue.",1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,180
+sinus and allergy issues sore throat runny nosesneezing coughing very tired fever but not sure how highlegs ache,1,1,count_1,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""leg pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,112
+"sinuses draining, super sore throat, body aches, diarrhea",1,1,count_1,llm,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,57
+arm/shoulder area is in pain,1,1,count_1,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}, {""term"": ""shoulder pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,28
+fatigue and headaches mostly,1,1,count_1,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,28
+"sore throat, lymph gland swelling",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,33
+acute lumbar sprain office visit with pcp,1,1,count_1,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,doctor_visit,"[{""condition"": ""lumbar sprain"", ""onset"": ""new""}]",False,41
+some twitching around left eye,1,1,count_1,llm,"[{""term"": ""muscle twitching"", ""category"": ""musculoskeletal""}]",False,False,,[],False,30
+headache  pain around eye diagnosed with glaucoma,1,1,count_1,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""eye pain"", ""category"": ""ophthalmological""}]",False,False,,"[{""condition"": ""glaucoma"", ""onset"": ""new""}]",False,49
+i had very bad joint paint in hips and shoulders about 36-50 hours after receiving the second shot.,1,1,count_1,llm,"[{""term"": ""arthralgia"", ""category"": ""musculoskeletal""}, {""term"": ""hip pain"", ""category"": ""musculoskeletal""}, {""term"": ""shoulder pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,99
+foggy medicine head feeling,1,1,count_1,llm,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,27
+back pain neck pain and into arms and legs primary,1,1,count_1,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}, {""term"": ""neck pain"", ""category"": ""musculoskeletal""}, {""term"": ""arm pain"", ""category"": ""musculoskeletal""}, {""term"": ""leg pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,50
+enlarged node above collarbone,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,30
+the second day i had100 degree temp and aches & chills,1,1,count_1,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""chills"", ""category"": ""systemic""}]",False,False,,[],False,54
+"twitching, dizziness, tingling, headache",1,1,count_1,llm,"[{""term"": ""muscle twitching"", ""category"": ""musculoskeletal""}, {""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""paresthesia"", ""category"": ""neurological""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,40
+mild rash on neck lymph nodes right below ear lobes. slightly itchy and bumpy but mild.,1,1,count_1,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,87
+swollen lymph in injection arm and chest,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,40
+"red splotch at the injection site yesterday around 4pm cst. warm to the touch, didnt itch and wasn't painful. mild headache that night took 200mg ibuprofen (day 14 after injection).pink splotch at the injection site today (day 15 after injection)",1,1,count_1,llm,"[{""term"": ""injection site redness"", ""category"": ""injection_site""}, {""term"": ""injection site warmth"", ""category"": ""injection_site""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,246
+head feels warmer than usual but no fever. its like a hot headache,1,1,count_1,llm,"[{""term"": ""head pressure"", ""category"": ""neurological""}]",False,False,,[],False,66
+ever since i got the second vaccination at the end of february my fasting blood sugar has been very high and it has not come down. i have type 2 diabetes and 2 autoimmune diseases. it's clear that my immune system was very negatively affected by it.,1,1,count_1,llm,"[{""term"": ""elevated blood sugar"", ""category"": ""metabolic""}]",False,False,,"[{""condition"": ""type 2 diabetes"", ""onset"": ""existing""}, {""condition"": ""autoimmune diseases"", ""onset"": ""existing""}]",False,249
+"on saturday, april 3, 2021 @ about 5pm, i noticed that my arm was again sore.  by 9:30 pm my arm was very warm, with a red, bumpy, lumpy rash.  the rash has been present everyday since then to one degree or another.",1,1,count_1,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}, {""term"": ""injection site warmth"", ""category"": ""injection_site""}, {""term"": ""injection site redness"", ""category"": ""injection_site""}, {""term"": ""rash"", ""category"": ""dermatological""}, {""term"": ""injection site lump"", ""category"": ""injection_site""}]",False,False,,[],False,215
+just recently started with scratchy throat and congestion. son is covid positive. just started today so unsure if it will develop into anything i'll miss work for or not,1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",True,False,,[],False,169
+i had hives on day 9 after 1st vaccine. no more hives since then but allergist is working on a safety plan for second vaccine. doctors office,1,1,count_1,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}]",False,False,doctor_visit,[],False,141
+swollen painful lymph node on left side of collar bone,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,54
+"the symptoms i had, muscle and body aches, only occurred the day after my shot.",1,1,count_1,llm,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,79
+not yet. small bruise at site. temp down to 96.6 hour after shot,1,1,count_1,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}, {""term"": ""blood pressure drop"", ""category"": ""cardiac""}]",False,False,,[],False,64
+"increased swelling, aches, internal burning as when initially pierced , fatigued, and headache.",1,1,count_1,llm,"[{""term"": ""skin swelling"", ""category"": ""dermatological""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""other"", ""raw"": ""internal burning"", ""category"": ""systemic""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,95
+cough fatigue runny nise,1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,24
+flu or bronchitis,1,1,count_1,llm,[],False,False,,"[{""condition"": ""flu"", ""onset"": ""unclear""}, {""condition"": ""bronchitis"", ""onset"": ""unclear""}]",False,17
+"contracted covid, along with vomiting, coughing, fever, etc. it lsted about two weeks. just stayed home?took a home-based covid test. debated going to the hospital, when the fever just happened to break.",1,1,count_1,llm,"[{""term"": ""vomiting"", ""category"": ""gastrointestinal""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}]",True,False,,[],False,203
+felt dizzy when i first awoke today.,1,1,count_1,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,36
+"several doctor visits . they think it is autoimmune disease. i am very upset because all this started under 12 hours of taking the pfizer  vaccine . ra specialist, orthopedic specialist a d primary doctor. obgyn, ultrasound radiology",1,1,count_1,llm,[],False,False,doctor_visit,"[{""condition"": ""autoimmune disease"", ""onset"": ""new""}]",False,233
+mild cough mild soa,1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,19
+lower oxygen level 93,1,1,count_1,llm,"[{""term"": ""hypoxemia"", ""category"": ""respiratory""}]",False,False,,[],False,21
+"flare up of my fibromyalgia- i had not had one in years and this one was awful it lasted more than a week and required anti inflammatory, muscle relaxers pain meds massage physical therapy and a tens unit",1,1,count_1,llm,"[{""term"": ""fibromyalgia flare"", ""category"": ""musculoskeletal""}]",False,False,,"[{""condition"": ""fibromyalgia"", ""onset"": ""existing""}]",False,204
+"severe congestion, scratchy achy throat, non stop cough, chills, low grade fever, achy and really tired, headache and nausea. getting tested thursday.",1,1,count_1,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,150
+"muscle cramps,forgetful",1,1,count_1,llm,"[{""term"": ""muscle spasm"", ""category"": ""musculoskeletal""}, {""term"": ""memory loss"", ""category"": ""neurological""}]",False,False,,[],False,23
+i randomly smell cigarette smoke.,1,1,count_1,llm,"[{""term"": ""phantosmia"", ""category"": ""sensory""}]",False,False,,[],False,33
+tested positive for covid on all 4/9/2022,1,1,count_1,llm,[],True,False,,[],False,41
+"muscle aches, feel feverish",1,1,count_1,llm,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,27
+"i had swelling behind both of my knees that i discovered on saturday 4/17. however, i had a vascular ultrasound done yesterday and they said they did not see any blood clots so not sure what it was or if it had anything to do with vaccine. also went in for vascular ultrasound",1,1,count_1,llm,"[{""term"": ""skin swelling"", ""category"": ""dermatological""}]",False,False,doctor_visit,[],False,276
+i contracted covid through a grandchild dropped off to visit. mom didn't tell me that she was not well.,1,1,count_1,llm,[],True,False,,[],False,103
+extreme gratitude!,1,1,count_1,llm,[],False,False,,[],False,18
+continuing joint pain on my hands but not as painful during first week after the second vaccine shot,1,1,count_1,llm,"[{""term"": ""arthralgia"", ""category"": ""musculoskeletal""}, {""term"": ""hand pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,100
+last night i had lots of trouble sleeping. i had muscle cramps on the bottom of the soles of my feet throughout the night. 6-8 occurrences requiring me to stand up and walk around.,1,1,count_1,llm,"[{""term"": ""insomnia"", ""category"": ""neurological""}, {""term"": ""muscle spasm"", ""category"": ""musculoskeletal""}, {""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,180
+just a uti.  not covid related,1,1,count_1,llm,[],False,False,,"[{""condition"": ""uti"", ""onset"": ""new""}]",True,30
+brief sweats,1,1,count_1,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,12
+"shin and foot pain, most likely from an increase in my outdoor sports lately.",1,1,count_1,llm,"[{""term"": ""leg pain"", ""category"": ""musculoskeletal""}, {""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],True,77
+"anxiety, which has happened in the past regular in person doctors office visit",1,1,count_1,llm,"[{""term"": ""anxiety"", ""category"": ""psychiatric""}]",False,False,doctor_visit,[],False,78
+"suffering seasonal pollen allergy, august-september",1,1,count_1,llm,[],False,False,,"[{""condition"": ""seasonal pollen allergy"", ""onset"": ""existing""}]",False,51
+chills and joint pains experienced ~18 hrs after injection and lasted ~6 hours,1,1,count_1,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""arthralgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,78
+coughing producing thick phlegm,1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,31
+never went to hospital but i think i had that heart inflammation side effect cause it was painful lasted a long time but now i am back to normal and back to lifting weights,1,1,count_1,llm,"[{""term"": ""myocarditis"", ""category"": ""cardiac""}]",False,False,,[],False,172
+"covid like symptoms- nausea, fatigue, loss of taste and smell, cough, short of breath",1,1,count_1,llm,"[{""term"": ""nausea"", ""category"": ""gastrointestinal""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""loss of taste"", ""category"": ""sensory""}, {""term"": ""anosmia"", ""category"": ""sensory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,85
+slightly sore throat on left side.,1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,34
+palpitations withe resting hr in the 90s on sat,1,1,count_1,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}, {""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,47
+"i have sore throat, sinus congestion and cough.",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""sinus pain"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,47
+my ear hurts as well,1,1,count_1,llm,"[{""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,20
+axillary and upper rib pain under axilla.,1,1,count_1,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,41
+i had a headache and flu-like symptoms on 2021-07-20. i got tested for covid 19 but it came back negative.,1,1,count_1,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""flu-like symptoms"", ""category"": ""systemic""}]",False,False,,[],False,106
+i had 2 lumps under my left armpit that appeared a few weeks after my second shot. doctors told me it was likely a lymph node reaction to the vaccine. theyve since gone away.,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,174
+"my coumadin levels are 8.0 plus. redness and bruising on my arms. cut my self shaving, took 48 hrs to stop bleeding. my joints ache something bad and my muscles ache. (b)(6) clinic",1,1,count_1,llm,"[{""term"": ""injection site redness"", ""category"": ""injection_site""}, {""term"": ""bruising"", ""category"": ""dermatological""}, {""term"": ""arthralgia"", ""category"": ""musculoskeletal""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,doctor_visit,[],False,180
+"intermittent co up gh, exercised induced shortness of breath (walking rapidly for short distance)",1,1,count_1,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,97
+longer period with more severe symptoms.,1,1,count_1,llm,"[{""term"": ""heavy periods"", ""category"": ""reproductive""}]",False,False,,[],False,40
+fever blister type spot above lip,1,1,count_1,llm,"[{""term"": ""cold sores"", ""category"": ""dermatological""}]",False,False,,[],False,33
+"vomiting, diarrhea, and sore throat",1,1,count_1,llm,"[{""term"": ""vomiting"", ""category"": ""gastrointestinal""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,35
+"menstrual cycle impact, changing",1,1,count_1,llm,"[{""term"": ""menstrual changes"", ""category"": ""reproductive""}]",False,False,,[],False,32
+"sudden sore throat, runny nose, cough, and headache.",1,1,count_1,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,52
+tunnel vision in right eye 1 time about 4 weeks ago.,1,1,count_1,llm,"[{""term"": ""vision loss"", ""category"": ""ophthalmological""}]",False,False,,[],False,52
+a bug: run down.,1,1,count_1,llm,"[{""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,16
+palpitations and dizziness about 10 minutes after the injection,1,1,count_1,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,63
+reduced lynph node swelling,1,1,count_1,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,27
+chronic hip pain,3,3,count_2_5,llm,"[{""term"": ""hip pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,16
+spotting when its not time for my period,2,2,count_2_5,llm,"[{""term"": ""vaginal bleeding"", ""category"": ""reproductive""}]",False,False,,[],False,40
+"chills, body aches, bad headache",2,2,count_2_5,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,32
+gas and frequent bowel movements,2,2,count_2_5,llm,"[{""term"": ""bloating"", ""category"": ""gastrointestinal""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,32
+bruising at and around the injection site,3,3,count_2_5,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,41
+covid outpatient infusion,2,2,count_2_5,llm,[],True,False,doctor_visit,[],False,25
+morning running nose,2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,20
+just a bit of tiredness,3,3,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,23
+not at this time!!,2,2,count_2_5,llm,[],False,False,,[],False,18
+bruising at injections site,5,5,count_2_5,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,27
+chest congestion sometimes,2,2,count_2_5,llm,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}]",False,False,,[],False,26
+sinus and bladder infection,2,2,count_2_5,llm,[],False,False,,"[{""condition"": ""sinus infection"", ""onset"": ""new""}, {""condition"": ""bladder infection"", ""onset"": ""new""}]",False,27
+on and off chest pains,3,3,count_2_5,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,22
+slight cough and nasal congestion.,2,2,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,34
+artery blockage,3,3,count_2_5,llm,[],False,False,,"[{""condition"": ""artery blockage"", ""onset"": ""unclear""}]",False,15
+developed fever blister,2,2,count_2_5,llm,"[{""term"": ""cold sores"", ""category"": ""dermatological""}]",False,False,,[],False,23
+slight cough and drainage,2,2,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""post-nasal drip"", ""category"": ""respiratory""}]",False,False,,[],False,25
+some soreness at injection site but not pain,3,3,count_2_5,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,44
+i think i got food poisoning.,3,3,count_2_5,llm,[],False,False,,"[{""condition"": ""food poisoning"", ""onset"": ""new""}]",True,29
+i had covid again a few weeks ago,2,2,count_2_5,llm,[],True,False,,[],False,33
+left side of face went numb,3,3,count_2_5,llm,"[{""term"": ""facial paralysis"", ""category"": ""neurological""}]",False,False,,[],False,27
+still diminished taste,2,2,count_2_5,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}]",False,False,,[],False,22
+"sore throat, post nasal drip, slight cough",2,2,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""post-nasal drip"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,42
+abdominal queasiness,5,4,count_2_5,llm,"[{""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,20
+"fatigue, headache, malaise",2,2,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,26
+"runny nose, nasal stuffiness",2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,28
+lymph node under injection arm swollen,5,5,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,38
+burning legs,3,3,count_2_5,llm,"[{""term"": ""leg pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,12
+heavy and frequent menstruation,2,2,count_2_5,llm,"[{""term"": ""heavy periods"", ""category"": ""reproductive""}, {""term"": ""menstrual changes"", ""category"": ""reproductive""}]",False,False,,[],False,31
+dizzy light,2,2,count_2_5,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,11
+arm hurt first night,2,2,count_2_5,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+had covid 1/17/22,4,4,count_2_5,llm,[],True,False,,[],False,17
+arm pain in shot arm,2,2,count_2_5,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+tearing and sneezing,2,2,count_2_5,llm,"[{""term"": ""watery eyes"", ""category"": ""ophthalmological""}, {""term"": ""sneezing"", ""category"": ""respiratory""}]",False,False,,[],False,20
+pins and needles in my hand,4,4,count_2_5,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,27
+slight sinus irritation,4,4,count_2_5,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,23
+runny nose alternating with congestion,2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,38
+"low energy, sore throat",4,4,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,23
+sore throat/dry cough,2,2,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,21
+diarrhea for about 24 hours,3,3,count_2_5,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,27
+dizzy shaky,3,3,count_2_5,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""tremor"", ""category"": ""neurological""}]",False,False,,[],False,11
+pulled muscle in calf,2,2,count_2_5,llm,"[{""term"": ""muscle spasm"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+sweating more frequently,2,2,count_2_5,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,24
+lump on neck.,3,3,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,13
+chest pains and sore throat,2,2,count_2_5,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,27
+"sore throat, cough, nasal drainage, fatigue",2,2,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""post-nasal drip"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,43
+metallic taste after vaccine for about an hour,2,2,count_2_5,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}]",False,False,,[],False,46
+swollen glands under my chin,3,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,28
+still coughing a lot.,2,1,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,21
+sore throat neck pain,3,3,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""neck pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+dx w osteoporosis,2,2,count_2_5,llm,[],False,False,,"[{""condition"": ""osteoporosis"", ""onset"": ""existing""}]",False,17
+just painful to touch,2,2,count_2_5,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,21
+i had a runny nose and congestion.,2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,34
+muscle tightness at the injection site,2,2,count_2_5,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,38
+some dizziness early morning,2,2,count_2_5,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,28
+no taste no smell and cough,2,2,count_2_5,llm,"[{""term"": ""loss of taste"", ""category"": ""sensory""}, {""term"": ""anosmia"", ""category"": ""sensory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,27
+"cough, runny nose, fever, headache",3,3,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,34
+back still hurting,2,2,count_2_5,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+warm flushing,3,3,count_2_5,llm,"[{""term"": ""flushing"", ""category"": ""systemic""}]",False,False,,[],False,13
+i'm feeling good,4,4,count_2_5,llm,[],False,False,,[],False,16
+fluttering in right ear continues,2,1,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""fluttering in right ear"", ""category"": ""audiological""}]",False,False,,[],False,33
+moderate headache today,5,5,count_2_5,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,23
+vertigo and inner ear pressure,2,2,count_2_5,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}, {""term"": ""ear fullness"", ""category"": ""audiological""}]",False,False,,[],False,30
+swelling under the armpit of injection arm,2,2,count_2_5,llm,"[{""term"": ""injection site swelling"", ""category"": ""injection_site""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,42
+a little tender at injection area,2,2,count_2_5,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,33
+vertigo ent doctor visit,2,2,count_2_5,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}]",False,False,doctor_visit,[],False,24
+total knee replacement surgery physical therapy,3,3,count_2_5,llm,[],False,False,surgery,[],False,47
+"depression, lethargy",5,5,count_2_5,llm,"[{""term"": ""depression"", ""category"": ""psychiatric""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,20
+migraine x2,4,4,count_2_5,llm,"[{""term"": ""migraine"", ""category"": ""neurological""}]",False,False,,[],False,11
+headache and asthma,4,4,count_2_5,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,"[{""condition"": ""asthma"", ""onset"": ""existing""}]",False,19
+a little dizzy this evening,2,2,count_2_5,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,27
+"lack of energy, tiredness",4,4,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,25
+"sore throat, stuffy nose, cough, fatigue",5,5,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,40
+fever  chills body aches,2,2,count_2_5,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,24
+mid and lower back pain,4,4,count_2_5,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,23
+small hives on face,2,2,count_2_5,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}]",False,False,,[],False,19
+anxiety doctor office visit,2,2,count_2_5,llm,"[{""term"": ""anxiety"", ""category"": ""psychiatric""}]",False,False,doctor_visit,[],False,27
+congestion. fever. cough.,2,2,count_2_5,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,25
+"running nose, headache, dry cough",2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,33
+swollen lymph nodes remain,3,3,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,26
+still cant breathe through my nose.,2,1,count_2_5,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,35
+extremely tired yesterday.,3,3,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,26
+tested positive for covid on july 4,2,2,count_2_5,llm,[],True,False,,[],False,35
+tingling in arm that i got the shot in,2,2,count_2_5,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,38
+post nasal drip and productive cough,2,2,count_2_5,llm,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,36
+armpit lymphatic pain,2,1,count_2_5,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,21
+"post-nasal drip, mild",2,1,count_2_5,llm,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}]",False,False,,[],False,21
+light headed a few times today,2,2,count_2_5,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,30
+sever head cold,3,3,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""head cold"", ""category"": ""respiratory""}]",False,False,,[],False,15
+swollen lymph nodes in the armpit.,4,4,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,34
+tired and a cough,4,4,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,17
+mild vertigo and brain fog,2,1,count_2_5,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}, {""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,26
+headache yesterday after shot,2,2,count_2_5,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,29
+"metallic taste, numbness in left side of face",2,2,count_2_5,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}, {""term"": ""numbness"", ""category"": ""neurological""}]",False,False,,[],False,45
+long covid complications,2,1,count_2_5,llm,[],False,False,,"[{""condition"": ""long covid"", ""onset"": ""existing""}]",False,24
+painful swollen lymph node in armpit on the same side as the injection,2,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,70
+fatigue vomiting,4,4,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""vomiting"", ""category"": ""gastrointestinal""}]",False,False,,[],False,16
+uti blood in urine,4,4,count_2_5,llm,"[{""term"": ""hematuria"", ""category"": ""urinary""}]",False,False,,"[{""condition"": ""uti"", ""onset"": ""new""}]",False,18
+health is fine,4,4,count_2_5,llm,[],False,False,,[],False,14
+laryngitis and congestion.,2,2,count_2_5,llm,"[{""term"": ""voice changes"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""laryngitis"", ""onset"": ""new""}]",False,26
+frequent stools but not diarrhea,2,2,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""frequent stools"", ""category"": ""gastrointestinal""}]",False,False,,[],False,32
+blood pressure still up,3,3,count_2_5,llm,"[{""term"": ""blood pressure elevation"", ""category"": ""cardiac""}]",False,False,,[],False,23
+bad diarrhea and nausea,2,2,count_2_5,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,23
+shingles on face.,3,3,count_2_5,llm,"[{""term"": ""shingles"", ""category"": ""dermatological""}]",False,False,,[],False,17
+semi loss of taste,3,3,count_2_5,llm,"[{""term"": ""loss of taste"", ""category"": ""sensory""}]",False,False,,[],False,18
+"sour throat, congestion",2,2,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,23
+needed tylenol for headache,2,2,count_2_5,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,27
+getting tested for covid,3,3,count_2_5,llm,[],False,False,,[],False,24
+maybe food poisoning,2,2,count_2_5,llm,[],False,False,,"[{""condition"": ""food poisoning"", ""onset"": ""unclear""}]",False,20
+possibly strep throat,3,3,count_2_5,llm,[],False,False,,"[{""condition"": ""strep throat"", ""onset"": ""unclear""}]",False,21
+congestion. sinus pressure,2,2,count_2_5,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,26
+"pain in left armpit, swollen lymph nodes",2,2,count_2_5,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,40
+being lightheaded,2,2,count_2_5,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,17
+no not right now,4,4,count_2_5,llm,[],False,False,,[],False,16
+nacrotic intestine,2,1,count_2_5,llm,[],False,False,,"[{""condition"": ""necrotic intestine"", ""onset"": ""unclear""}]",False,18
+sweaty for about 10 minutes,2,2,count_2_5,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,27
+underlying conditions,4,1,count_2_5,llm,[],False,False,,[],False,21
+difficulty breathing at times.,4,4,count_2_5,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,30
+still have slight back pain,2,1,count_2_5,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,27
+i got a mild case of covid,5,5,count_2_5,llm,[],True,False,,[],False,26
+swollen itchy arm,4,4,count_2_5,llm,"[{""term"": ""injection site swelling"", ""category"": ""injection_site""}, {""term"": ""injection site itching"", ""category"": ""injection_site""}]",False,False,,[],False,17
+"allergies, stuffy nose, sore throat",2,2,count_2_5,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""allergies"", ""onset"": ""existing""}]",False,35
+lymph nodes in groin,3,1,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,20
+lethargic and upset stomach,2,2,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""other"", ""raw"": ""upset stomach"", ""category"": ""gastrointestinal""}]",False,False,,[],False,27
+runny niae,2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,10
+redness around the injection area.,2,2,count_2_5,llm,"[{""term"": ""injection site redness"", ""category"": ""injection_site""}]",False,False,,[],False,34
+swollen lymph nodes in armpit of injection site.,3,3,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,48
+kidney spasms,2,2,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""kidney spasms"", ""category"": ""urinary""}]",False,False,,[],False,13
+head cold this week,4,4,count_2_5,llm,[],False,False,,"[{""condition"": ""head cold"", ""onset"": ""new""}]",False,19
+low thyroid function,3,3,count_2_5,llm,[],False,False,,"[{""condition"": ""low thyroid function"", ""onset"": ""existing""}]",False,20
+i slept all day today.,2,2,count_2_5,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,22
+back pain/ache,5,5,count_2_5,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,14
+itching in different areas of my body,2,2,count_2_5,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,37
+chest painshortness of breath,2,2,count_2_5,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,29
+numb tingly tongue,2,2,count_2_5,llm,"[{""term"": ""numbness"", ""category"": ""neurological""}, {""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,18
+"cough, conjunctivitis, runny nose",2,2,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""conjunctivitis"", ""onset"": ""new""}]",False,33
+metal taste 30 minutes after injection,2,2,count_2_5,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}]",False,False,,[],False,38
+swollen axillary lymph nodes with pain,2,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,38
+runny nose headache sneezing,2,2,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""sneezing"", ""category"": ""respiratory""}]",False,False,,[],False,28
+injection armpit lymph node pain,3,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,32
+"scratchy throat, fatigue, runny nose",3,3,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,36
+cystic acne dermatologist,2,2,count_2_5,llm,[],False,False,,"[{""condition"": ""cystic acne"", ""onset"": ""existing""}]",False,25
+throat slightly scratchy,3,3,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,24
+head aces,4,4,count_2_5,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,9
+tired but not too much,2,1,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,22
+still some lack of balance,2,2,count_2_5,llm,"[{""term"": ""balance problems"", ""category"": ""neurological""}]",False,False,,[],False,26
+heart/chest pains,4,4,count_2_5,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,17
+ears itching,2,2,count_2_5,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,12
+general awesomeness,4,4,count_2_5,llm,[],False,False,,[],False,19
+diagnosed with pulmonary hypertension,4,3,count_2_5,llm,[],False,False,,"[{""condition"": ""pulmonary hypertension"", ""onset"": ""new""}]",False,37
+underarm pain on the injection site,2,2,count_2_5,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,35
+rash across abdomen,2,2,count_2_5,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,19
+sinus infection in person doctor appointment,2,2,count_2_5,llm,[],False,False,doctor_visit,"[{""condition"": ""sinus infection"", ""onset"": ""new""}]",False,44
+"sore throat, sinus drainage, cough, fatigue",2,2,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""post-nasal drip"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,43
+"jittery, irritable",3,3,count_2_5,llm,"[{""term"": ""irritability"", ""category"": ""psychiatric""}, {""term"": ""other"", ""raw"": ""jittery"", ""category"": ""psychiatric""}]",False,False,,[],False,18
+frequent sweating,4,4,count_2_5,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,17
+"slight cough, milder than yesterday",2,2,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,35
+rash on my neck area,4,4,count_2_5,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,20
+real dizzy,3,3,count_2_5,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,10
+lingering chest pain,4,4,count_2_5,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,20
+water eye and running nose,2,2,count_2_5,llm,"[{""term"": ""watery eyes"", ""category"": ""ophthalmological""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,26
+legs feel week,4,4,count_2_5,llm,"[{""term"": ""muscle weakness"", ""category"": ""musculoskeletal""}]",False,False,,[],False,14
+all mild symptoms.,2,2,count_2_5,llm,[],False,False,,[],False,18
+left breast pain (same side as injection),2,1,count_2_5,llm,"[{""term"": ""breast pain"", ""category"": ""reproductive""}]",False,False,,[],False,41
+cough sinuses,3,3,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,13
+tested positive 9 days ago,2,2,count_2_5,llm,[],True,False,,[],False,26
+axillary lymphadenopathy on the same side as injection,2,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,54
+tired and body aching,2,2,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+warm ness around injection site,2,2,count_2_5,llm,"[{""term"": ""injection site warmth"", ""category"": ""injection_site""}]",False,False,,[],False,31
+anemic office visit,4,4,count_2_5,llm,"[{""term"": ""anemia"", ""category"": ""hematological""}]",False,False,doctor_visit,"[{""condition"": ""anemia"", ""onset"": ""existing""}]",False,19
+"runny nose, sore throat. cough",4,4,count_2_5,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,30
+lymph nodes in arm pit still sore,2,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,33
+under arm lymph node swollen and painful,2,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,40
+swollen tongue.,2,2,count_2_5,llm,"[{""term"": ""skin swelling"", ""category"": ""dermatological""}]",False,False,,[],False,15
+sore throat  tested for covid,2,2,count_2_5,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,29
+excessive mucous,2,1,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""excessive mucous"", ""category"": ""respiratory""}]",False,False,,[],False,16
+cabeza pesada,2,1,count_2_5,llm,"[{""term"": ""head pressure"", ""category"": ""neurological""}]",False,False,,[],False,13
+soreness at vaccination location,3,3,count_2_5,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,32
+ehlers danlos syndrome pain,2,1,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""pain"", ""category"": ""musculoskeletal""}]",False,False,,"[{""condition"": ""ehlers danlos syndrome"", ""onset"": ""existing""}]",False,27
+appetite off,2,2,count_2_5,llm,"[{""term"": ""appetite loss"", ""category"": ""systemic""}]",False,False,,[],False,12
+"chest tightness, dizzy",2,2,count_2_5,llm,"[{""term"": ""chest tightness"", ""category"": ""cardiac""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,22
+just a little cough here and there,2,2,count_2_5,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,34
+enflamed lymph nodes,3,3,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,20
+diahriah,2,2,count_2_5,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,8
+occasional positional vertigo,2,2,count_2_5,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}]",False,False,,[],False,29
+exasperated copd,2,1,count_2_5,llm,[],False,False,,"[{""condition"": ""copd"", ""onset"": ""existing""}]",False,16
+more mucus than normal,4,4,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""more mucus than normal"", ""category"": ""respiratory""}]",False,False,,[],False,22
+eyes felt heavy,5,5,count_2_5,llm,"[{""term"": ""other"", ""raw"": ""eyes felt heavy"", ""category"": ""ophthalmological""}]",False,False,,[],False,15
+one instance of vomiting,2,2,count_2_5,llm,"[{""term"": ""vomiting"", ""category"": ""gastrointestinal""}]",False,False,,[],False,24
+swollen lymph nodes subsiding,2,2,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,29
+weakness and tiredness.,4,3,count_2_5,llm,"[{""term"": ""weakness"", ""category"": ""systemic""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,23
+my arm is a little bit sore,4,4,count_2_5,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,27
+stay tired all the time,2,2,count_2_5,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,23
+swollen lymph node under arm on side of vaccination,3,3,count_2_5,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,51
+skin is hot to the touch at the injection site,2,2,count_2_5,llm,"[{""term"": ""injection site warmth"", ""category"": ""injection_site""}]",False,False,,[],False,46
+chest painshort of breath,2,2,count_2_5,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,25
+eye pain/sensitivity,3,2,count_2_5,llm,"[{""term"": ""eye pain"", ""category"": ""ophthalmological""}, {""term"": ""light sensitivity"", ""category"": ""ophthalmological""}]",False,False,,[],False,20
+head ache all day,2,2,count_2_5,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,17
+localized hives,4,4,count_2_5,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}]",False,False,,[],False,15
+arthritis of the spine,2,2,count_2_5,llm,[],False,False,,"[{""condition"": ""arthritis of the spine"", ""onset"": ""existing""}]",False,22
+cold cough fever,9,9,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,16
+soreness where shot was injected,11,11,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,32
+"cold symptoms, cough, sore throat",13,13,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,33
+tingling of skin,9,9,count_6_20,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,16
+retinal migraine,6,6,count_6_20,llm,"[{""term"": ""migraine"", ""category"": ""neurological""}]",False,False,,[],False,16
+tored,8,8,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,5
+armpit soreness on same side as injection,6,4,count_6_20,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,41
+cough off and on,10,10,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,16
+itching in my back,7,3,count_6_20,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,18
+minor abdominal discomfort,6,6,count_6_20,llm,"[{""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}]",False,False,,[],False,26
+"shortness of breath, headache, fatigue",7,7,count_6_20,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,38
+"sore throat, nasal congestion, headache, fatigue",8,8,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,48
+massage therapy,20,20,count_6_20,llm,[],False,False,,[],False,15
+"sore throat, nasal congestion, fatigue.",7,7,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,39
+non-covid related,6,6,count_6_20,llm,[],False,False,,[],True,17
+axillary lymph edema,7,6,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],False,20
+"chest pain, shortness of breath, dizziness",10,10,count_6_20,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,42
+sore around the injection,7,7,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,25
+"fever, chills, headache, nausea",15,15,count_6_20,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,31
+swollen lymph nodes in armpit of injection,6,5,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,42
+hospitalized with pneumonia,14,14,count_6_20,llm,[],False,False,hospitalization,"[{""condition"": ""pneumonia"", ""onset"": ""new""}]",False,27
+kidney stone removal,11,11,count_6_20,llm,[],False,False,surgery,"[{""condition"": ""kidney stone"", ""onset"": ""existing""}]",False,20
+"sinus pressure, fatigue",15,15,count_6_20,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,23
+ulcer in my mouth,6,4,count_6_20,llm,"[{""term"": ""mouth sores"", ""category"": ""gastrointestinal""}]",False,False,,[],False,17
+increased insomnia,15,15,count_6_20,llm,"[{""term"": ""insomnia"", ""category"": ""neurological""}]",False,False,,[],False,18
+ear irritation,6,5,count_6_20,llm,"[{""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,14
+arm still bruised at injection site,7,7,count_6_20,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,35
+bad asthma,13,13,count_6_20,llm,[],False,False,,"[{""condition"": ""asthma"", ""onset"": ""existing""}]",False,10
+none. feel great.,11,11,count_6_20,llm,[],False,False,,[],False,17
+"sneezing, coughing, headache",11,11,count_6_20,llm,"[{""term"": ""sneezing"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,28
+i feel light headed,7,7,count_6_20,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,19
+i caught covid-19.,12,12,count_6_20,llm,[],True,False,,[],False,18
+cold bronchitis,6,6,count_6_20,llm,[],False,False,,"[{""condition"": ""bronchitis"", ""onset"": ""new""}]",False,15
+slight chest congestion.,10,10,count_6_20,llm,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}]",False,False,,[],False,24
+excellent health,12,12,count_6_20,llm,[],False,False,,[],False,16
+tired/lethargic,7,7,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,15
+"no, im fine",7,3,count_6_20,llm,[],False,False,,[],False,11
+so far ok,6,6,count_6_20,llm,[],False,False,,[],False,9
+just a little tenderness at the injection site.,11,11,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,47
+no symptoms at all!,8,8,count_6_20,llm,[],False,False,,[],False,19
+injection site soreness mild,8,8,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,28
+elevated blood pressure and pulse,11,11,count_6_20,llm,"[{""term"": ""blood pressure elevation"", ""category"": ""cardiac""}, {""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,33
+sinuses blocked,6,6,count_6_20,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,15
+armpit lymph node tenderness,17,17,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,28
+swollen left leg,16,11,count_6_20,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}, {""term"": ""leg pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,16
+"no, not at this time",7,7,count_6_20,llm,[],False,False,,[],False,20
+slight soreness in left arm,9,9,count_6_20,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,27
+problems urinating,6,6,count_6_20,llm,"[{""term"": ""urinary retention"", ""category"": ""urinary""}]",False,False,,[],False,18
+redness and itchiness at injection site,11,11,count_6_20,llm,"[{""term"": ""injection site redness"", ""category"": ""injection_site""}, {""term"": ""injection site itching"", ""category"": ""injection_site""}]",False,False,,[],False,39
+ovarian cyst rupture,18,18,count_6_20,llm,"[{""term"": ""pelvic pain"", ""category"": ""reproductive""}]",False,False,,"[{""condition"": ""ovarian cyst"", ""onset"": ""new""}]",False,20
+drainage and sore throat,20,20,count_6_20,llm,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,24
+numbness left hand,10,9,count_6_20,llm,"[{""term"": ""numbness"", ""category"": ""neurological""}]",False,False,,[],False,18
+heavy heartbeat,6,5,count_6_20,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}]",False,False,,[],False,15
+feel run down,14,14,count_6_20,llm,"[{""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,13
+only pain in my arm,7,7,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,19
+improved from yesterday,11,11,count_6_20,llm,[],False,False,,[],False,23
+dizzy all the time,13,13,count_6_20,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,18
+dry mouth still,6,6,count_6_20,llm,"[{""term"": ""dry mouth"", ""category"": ""gastrointestinal""}]",False,False,,[],False,15
+watery eyes runny nose,9,8,count_6_20,llm,"[{""term"": ""watery eyes"", ""category"": ""ophthalmological""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,22
+ankle hurts,7,7,count_6_20,llm,"[{""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,11
+"back pain, shortness of breath",6,6,count_6_20,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}, {""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,30
+"sore throat, low energy",9,9,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,23
+bursitis in left elbow,7,6,count_6_20,llm,[],False,False,,"[{""condition"": ""bursitis"", ""onset"": ""unclear""}]",False,22
+palpitations and tachycardia,20,18,count_6_20,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}, {""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,28
+pain in right breast,15,15,count_6_20,llm,"[{""term"": ""breast pain"", ""category"": ""reproductive""}]",False,False,,[],False,20
+"cough, runny nose, fatigue.",16,16,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,27
+tested positive for covid two weeks ago,6,6,count_6_20,llm,[],True,False,,[],False,39
+vertigo!,7,7,count_6_20,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}]",False,False,,[],False,8
+still have rash,14,13,count_6_20,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,15
+very light cough,8,8,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,16
+didn't sleep well last night.,18,18,count_6_20,llm,"[{""term"": ""sleep disturbance"", ""category"": ""neurological""}]",False,False,,[],False,29
+right hand tingling,6,4,count_6_20,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,19
+clear sinus drainage,9,9,count_6_20,llm,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}]",False,False,,[],False,20
+everything is great,7,7,count_6_20,llm,[],False,False,,[],False,19
+arm heavy,7,7,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,9
+sore throat/ cough,14,13,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,18
+spastic quadriplegia,9,1,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""spastic quadriplegia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+"coughing, sneezing, fatigue",14,14,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,27
+lymph nodes in armpit are swollen,18,16,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,33
+dizzy head,10,10,count_6_20,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,10
+blisters on my tongue,9,8,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""blisters on my tongue"", ""category"": ""dental""}]",False,False,,[],False,21
+little off balance,6,6,count_6_20,llm,"[{""term"": ""balance problems"", ""category"": ""neurological""}]",False,False,,[],False,18
+"sore throat, headache, fatigue, diarrhea",6,6,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,40
+i have covid now.,18,18,count_6_20,llm,[],True,False,,[],False,17
+vertigo this morning,10,10,count_6_20,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}]",False,False,,[],False,20
+hives and rashes,12,12,count_6_20,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}, {""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,16
+swollen right supraclavicular lymph node,7,6,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,40
+dizziness and swollen lymph nodes,11,11,count_6_20,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,33
+"sore throat, cough, head ache",7,7,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,29
+fatigue more than usual,15,15,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,23
+tachycardia and hypertension,10,10,count_6_20,llm,"[{""term"": ""tachycardia"", ""category"": ""cardiac""}, {""term"": ""blood pressure elevation"", ""category"": ""cardiac""}]",False,False,,[],False,28
+i was positive for covid 19,6,6,count_6_20,llm,[],True,False,,[],False,27
+bruise remains at injection site,7,6,count_6_20,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,32
+throat feels a bit swollen,6,6,count_6_20,llm,"[{""term"": ""throat swelling"", ""category"": ""allergic""}]",False,False,,[],False,26
+swollen glands at throat,6,6,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,24
+muscle soreness at the injection site.,9,9,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,38
+low resting heart rate,7,7,count_6_20,llm,"[{""term"": ""bradycardia"", ""category"": ""cardiac""}]",False,False,,[],False,22
+"fatigue, headache, muscle ache",6,6,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,30
+anaphylactic shock,13,12,count_6_20,llm,"[{""term"": ""anaphylaxis"", ""category"": ""allergic""}]",False,False,,[],False,18
+very slight soreness at the injection site.,12,12,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,43
+soreness where i got the injection,6,6,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,34
+elevated lfts,13,13,count_6_20,llm,"[{""term"": ""elevated liver enzymes"", ""category"": ""metabolic""}]",False,False,,[],False,13
+lymph node swelling on left neck,6,2,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,32
+my back hurt,6,6,count_6_20,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,12
+pain in fingers,13,13,count_6_20,llm,"[{""term"": ""hand pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,15
+teeth pain and sensitivity,6,6,count_6_20,llm,"[{""term"": ""toothache"", ""category"": ""dental""}, {""term"": ""tooth sensitivity"", ""category"": ""dental""}]",False,False,,[],False,26
+pain in chest and back,9,9,count_6_20,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}, {""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,22
+nasal dripping,19,19,count_6_20,llm,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}]",False,False,,[],False,14
+runny nose (allergies),13,11,count_6_20,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],True,22
+discomfort in arm pit area,6,6,count_6_20,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,26
+neck pain on right side,10,10,count_6_20,llm,"[{""term"": ""neck pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,23
+injection arm aches,6,6,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,19
+overall skin sensitivity,9,9,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""overall skin sensitivity"", ""category"": ""dermatological""}]",False,False,,[],False,24
+mental fogginess.,6,6,count_6_20,llm,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,17
+soreness where i got my shot,7,7,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,28
+soreness in deltoid,6,6,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,19
+diarrhea for a week.,6,6,count_6_20,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,20
+my back aches,6,6,count_6_20,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,13
+dental appointment,11,11,count_6_20,llm,[],False,False,doctor_visit,[],False,18
+lump on my collar bone,11,11,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""lump on collar bone"", ""category"": ""musculoskeletal""}]",False,False,,[],False,22
+"cough, congestion, stuffy nose",13,13,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""chest congestion"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,30
+"joint and muscle pain, fatigue",6,6,count_6_20,llm,"[{""term"": ""arthralgia"", ""category"": ""musculoskeletal""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,30
+appendicitis resulting in appendectomy,6,6,count_6_20,llm,[],False,False,surgery,"[{""condition"": ""appendicitis"", ""onset"": ""new""}]",False,38
+lichen sclerosus,15,13,count_6_20,llm,[],False,False,,"[{""condition"": ""lichen sclerosus"", ""onset"": ""existing""}]",False,16
+feel like i'm getting a cold.,9,9,count_6_20,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,29
+swelling in legs and ankles,6,6,count_6_20,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],False,27
+headache every day.,18,18,count_6_20,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,19
+sore throat stuffiness,6,6,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,22
+fatigue sore throat congestion,8,8,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,30
+really hot,12,12,count_6_20,llm,"[{""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,10
+"cough, fever, headache, fatigue",12,12,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,31
+"no, feel fine",6,6,count_6_20,llm,[],False,False,,[],False,13
+"cough, headaches, congestion",8,8,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,28
+stuffy nose and sinuses,10,10,count_6_20,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,23
+covid and diverticulitis,10,10,count_6_20,llm,[],True,False,,"[{""condition"": ""diverticulitis"", ""onset"": ""unclear""}]",False,24
+only in morning,6,6,count_6_20,llm,[],False,False,,[],False,15
+"lightheadedness, disorientation, cognitive fog",6,1,count_6_20,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}, {""term"": ""confusion"", ""category"": ""neurological""}, {""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,46
+sweating really bad,6,6,count_6_20,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,19
+somewhat lethargic,12,12,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,18
+rsd/crps,12,2,count_6_20,llm,[],False,False,,"[{""condition"": ""complex regional pain syndrome"", ""onset"": ""existing""}]",False,8
+major hair loss,19,18,count_6_20,llm,"[{""term"": ""hair loss"", ""category"": ""dermatological""}]",False,False,,[],False,15
+slightest headache,7,7,count_6_20,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,18
+arm is still slightly sore,12,12,count_6_20,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,26
+just sore arm from injection,9,9,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,28
+mild covid case,10,10,count_6_20,llm,[],True,False,,[],False,15
+severe neck and back pain,11,11,count_6_20,llm,"[{""term"": ""neck pain"", ""category"": ""musculoskeletal""}, {""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,25
+soreness near injection area,6,6,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,28
+taste issues,17,15,count_6_20,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}]",False,False,,[],False,12
+hot flashes and sweaty,6,6,count_6_20,llm,"[{""term"": ""hot flashes"", ""category"": ""systemic""}, {""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,22
+shortness of breath - mild,11,8,count_6_20,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,26
+swollen feet.,10,10,count_6_20,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],False,13
+"phlegm, runny nose",7,7,count_6_20,llm,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,18
+pain in the armpit of the injected arm,8,8,count_6_20,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,38
+"lethargic, tired",9,9,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,16
+swollen lymph node under arm near injection site,7,7,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,48
+shoulder tightness,6,6,count_6_20,llm,"[{""term"": ""shoulder pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+swollen glands under left arm,8,8,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,29
+myositis,10,10,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""myositis"", ""category"": ""musculoskeletal""}]",False,False,,[],False,8
+slight heartburn,19,19,count_6_20,llm,"[{""term"": ""acid reflux"", ""category"": ""gastrointestinal""}]",False,False,,[],False,16
+sinus infection/bronchitis,15,15,count_6_20,llm,[],False,False,,"[{""condition"": ""sinus infection"", ""onset"": ""new""}, {""condition"": ""bronchitis"", ""onset"": ""new""}]",False,26
+swollen lymph node on vaccination arm,6,3,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,37
+i have covid currently.,11,11,count_6_20,llm,[],True,False,,[],False,23
+racing thoughts,13,13,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""racing thoughts"", ""category"": ""psychiatric""}]",False,False,,[],False,15
+due to lyme disease,7,3,count_6_20,llm,[],False,False,,"[{""condition"": ""lyme disease"", ""onset"": ""existing""}]",True,19
+light headed for about an hour,11,11,count_6_20,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,30
+had a cough,18,18,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,11
+little pain in the arm,15,15,count_6_20,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,22
+headache  nausea,7,7,count_6_20,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,16
+swollen lymph node on the left side of my neck,9,9,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,46
+"sore throat, achiness",10,10,count_6_20,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+cough/tickle in throat,6,6,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""other"", ""raw"": ""tickle in throat"", ""category"": ""respiratory""}]",False,False,,[],False,22
+itchy palms and feet,6,6,count_6_20,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,20
+food cravings,10,9,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""food cravings"", ""category"": ""systemic""}]",False,False,,[],False,13
+tachy,9,7,count_6_20,llm,"[{""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,5
+i had covid in late january.,7,7,count_6_20,llm,[],True,False,,[],False,28
+pregnant and breastfeeding,8,6,count_6_20,llm,[],False,True,,[],False,26
+sleepless nights,15,14,count_6_20,llm,"[{""term"": ""insomnia"", ""category"": ""neurological""}]",False,False,,[],False,16
+forgetfullness,9,9,count_6_20,llm,"[{""term"": ""memory loss"", ""category"": ""neurological""}]",False,False,,[],False,14
+"diarrhea, cough, congestion",7,7,count_6_20,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,27
+"vertigo, hot flashes",13,9,count_6_20,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}, {""term"": ""hot flashes"", ""category"": ""systemic""}]",False,False,,[],False,20
+flu like sx,11,11,count_6_20,llm,"[{""term"": ""flu-like symptoms"", ""category"": ""systemic""}]",False,False,,[],False,11
+painful swallowing,18,14,count_6_20,llm,"[{""term"": ""difficulty swallowing"", ""category"": ""gastrointestinal""}]",False,False,,[],False,18
+"blurred vision, light sensitivity",6,3,count_6_20,llm,"[{""term"": ""blurry vision"", ""category"": ""ophthalmological""}, {""term"": ""light sensitivity"", ""category"": ""ophthalmological""}]",False,False,,[],False,33
+swollen/painful armpit,9,8,count_6_20,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,22
+cold cough sore throat,20,20,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,22
+"sinus congestion, drainage",8,8,count_6_20,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}, {""term"": ""post-nasal drip"", ""category"": ""respiratory""}]",False,False,,[],False,26
+mild tenderness at shot site,6,6,count_6_20,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,28
+swollen lymph nodes under arm where i received injection,8,8,count_6_20,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,56
+tired and runny nose,7,7,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,20
+cold urticaria,6,6,count_6_20,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}]",False,False,,[],False,14
+dystonia,6,6,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""dystonia"", ""category"": ""neurological""}]",False,False,,[],False,8
+dizziness again,6,6,count_6_20,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,15
+stif neck,7,7,count_6_20,llm,"[{""term"": ""neck pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,9
+chest tightness and sore throat,12,12,count_6_20,llm,"[{""term"": ""chest tightness"", ""category"": ""cardiac""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,31
+"bad cough, sore throat",9,9,count_6_20,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,22
+"stomachache, headache",9,9,count_6_20,llm,"[{""term"": ""abdominal pain"", ""category"": ""gastrointestinal""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,21
+tired/fatigue,17,17,count_6_20,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,13
+sore right knee,7,7,count_6_20,llm,"[{""term"": ""knee pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,15
+mouth blister,10,10,count_6_20,llm,"[{""term"": ""mouth sores"", ""category"": ""gastrointestinal""}]",False,False,,[],False,13
+may be seasonal allergies,7,7,count_6_20,llm,"[{""term"": ""other"", ""raw"": ""seasonal allergies"", ""category"": ""allergic""}]",False,False,,[],True,25
+"runny nose, headaches",38,38,count_21_100,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,21
+tested positive for flu,24,24,count_21_100,llm,[],False,False,,"[{""condition"": ""flu"", ""onset"": ""new""}]",False,23
+scratchy throat and congestion,59,58,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,30
+"cough, runny nose, sore throat.",22,22,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,31
+swelling of lips,39,37,count_21_100,llm,"[{""term"": ""facial swelling"", ""category"": ""allergic""}]",False,False,,[],False,16
+itchy skin.,28,28,count_21_100,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,11
+i developed shingles,38,38,count_21_100,llm,"[{""term"": ""shingles"", ""category"": ""dermatological""}]",False,False,,[],False,20
+yellow bruise at injection site,24,20,count_21_100,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,31
+feel feverish,32,32,count_21_100,llm,"[{""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,13
+heart inflammation,37,35,count_21_100,llm,"[{""term"": ""myocarditis"", ""category"": ""cardiac""}]",False,False,,[],False,18
+two colds,33,33,count_21_100,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,9
+possible yeast infection,23,21,count_21_100,llm,[],False,False,,"[{""condition"": ""yeast infection"", ""onset"": ""unclear""}]",False,24
+low sodium,39,35,count_21_100,llm,"[{""term"": ""low sodium"", ""category"": ""metabolic""}]",False,False,,[],False,10
+achy muscles and joints,26,25,count_21_100,llm,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""arthralgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,23
+epilepsy,58,51,count_21_100,llm,[],False,False,,"[{""condition"": ""epilepsy"", ""onset"": ""existing""}]",False,8
+shoulder sore,49,49,count_21_100,llm,"[{""term"": ""shoulder pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,13
+a cold and cough,31,31,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,16
+un poco de mareo,24,22,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,16
+runny nose & congestion,34,33,count_21_100,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,23
+duzziness,23,23,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,9
+slight muscle ache at injection site,22,22,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,36
+dry hacking cough,51,45,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,17
+sore throat and mild congestion,25,25,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,31
+just a very sore arm,26,26,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,20
+tested positive for covid-19 today,39,39,count_21_100,llm,[],True,False,,[],False,34
+continued dizziness,32,26,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,19
+sore throat tired,27,27,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,17
+body aches.,100,100,count_21_100,llm,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,11
+chest and head congestion,38,36,count_21_100,llm,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}, {""term"": ""head pressure"", ""category"": ""neurological""}]",False,False,,[],False,25
+sore arm at shot site,40,40,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,21
+"sore throat, malaise",47,47,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,20
+itching at vaccination site,31,31,count_21_100,llm,"[{""term"": ""injection site itching"", ""category"": ""injection_site""}]",False,False,,[],False,27
+mild bruising,21,21,count_21_100,llm,"[{""term"": ""bruising"", ""category"": ""dermatological""}]",False,False,,[],False,13
+"sore arm, fatigue",26,26,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,17
+minor tiredness,25,24,count_21_100,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,15
+sinus pressure and cough,24,24,count_21_100,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,24
+"cough, headaches",37,37,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,16
+"tired, fatigue",30,30,count_21_100,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,14
+whole body itching,31,30,count_21_100,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,18
+abnormal menstrual spotting,30,27,count_21_100,llm,"[{""term"": ""irregular periods"", ""category"": ""reproductive""}]",False,False,,[],False,27
+covid in jan,23,23,count_21_100,llm,[],True,False,,[],False,12
+"cough, congestion, sore throat, headache",46,46,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,40
+neck and lower back pain,28,26,count_21_100,llm,"[{""term"": ""neck pain"", ""category"": ""musculoskeletal""}, {""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,24
+"ear pain, sore throat",29,26,count_21_100,llm,"[{""term"": ""ear pain"", ""category"": ""audiological""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,21
+scratchy eyes,21,20,count_21_100,llm,"[{""term"": ""eye redness"", ""category"": ""ophthalmological""}]",False,False,,[],False,13
+"sinus infection, headache",21,21,count_21_100,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,"[{""condition"": ""sinus infection"", ""onset"": ""new""}]",False,25
+losing my hair,22,22,count_21_100,llm,"[{""term"": ""hair loss"", ""category"": ""dermatological""}]",False,False,,[],False,14
+rash on injection arm,52,52,count_21_100,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,21
+"sore throat, light cough",24,24,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,24
+period cramps,68,63,count_21_100,llm,"[{""term"": ""dysmenorrhea"", ""category"": ""reproductive""}]",False,False,,[],False,13
+little shortness of breath,40,40,count_21_100,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,26
+slight ear ringing,28,27,count_21_100,llm,"[{""term"": ""tinnitus"", ""category"": ""audiological""}]",False,False,,[],False,18
+tingling hand,24,24,count_21_100,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,13
+ears hurting,24,24,count_21_100,llm,"[{""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,12
+taste of metal in mouth,25,24,count_21_100,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}]",False,False,,[],False,23
+weakness and fatigue,37,36,count_21_100,llm,"[{""term"": ""weakness"", ""category"": ""systemic""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,20
+"runny, stuffy nose",66,63,count_21_100,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,18
+"sore throat, cough, runny nose, congestion",22,22,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,42
+caught,44,41,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""caught"", ""category"": ""systemic""}]",False,False,,[],False,6
+"chills, muscle aches",23,22,count_21_100,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+just pain at the injection site,38,38,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,31
+extreme sleepiness,45,44,count_21_100,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,18
+tonsils swollen,21,16,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""tonsils swollen"", ""category"": ""respiratory""}]",False,False,,[],False,15
+migraine yesterday,48,48,count_21_100,llm,"[{""term"": ""migraine"", ""category"": ""neurological""}]",False,False,,[],False,18
+hives all over,55,53,count_21_100,llm,"[{""term"": ""hives"", ""category"": ""dermatological""}]",False,False,,[],False,14
+just a little tired.,88,88,count_21_100,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,20
+swollen lymph nodes in armpit of injected arm,79,69,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,45
+cold and ear infection,43,42,count_21_100,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}, {""condition"": ""ear infection"", ""onset"": ""new""}]",False,22
+fluid in ears,29,27,count_21_100,llm,"[{""term"": ""ear fullness"", ""category"": ""audiological""}]",False,False,,[],False,13
+rash on my body,25,24,count_21_100,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,15
+coughfatigue,21,21,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,12
+swollen lymph nodes under right arm,71,64,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,35
+mild disorientation,30,30,count_21_100,llm,"[{""term"": ""confusion"", ""category"": ""neurological""}]",False,False,,[],False,19
+pain at the site of injection,32,32,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,29
+coughing mucus,24,24,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,14
+rash on right arm,26,26,count_21_100,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,17
+breakthrough bleeding,48,41,count_21_100,llm,"[{""term"": ""vaginal bleeding"", ""category"": ""reproductive""}]",False,False,,[],False,21
+continued vertigo,22,15,count_21_100,llm,"[{""term"": ""vertigo"", ""category"": ""neurological""}]",False,False,,[],False,17
+painful arm,23,23,count_21_100,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,11
+toothaches,34,33,count_21_100,llm,"[{""term"": ""toothache"", ""category"": ""dental""}]",False,False,,[],False,10
+arm is mildly sore,28,28,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,18
+"sore throat,  congestion",33,33,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,24
+was diagnosed with covid,44,44,count_21_100,llm,[],True,False,,[],False,24
+i had the flu.,55,55,count_21_100,llm,[],False,False,,"[{""condition"": ""flu"", ""onset"": ""new""}]",False,14
+some palpitations,24,24,count_21_100,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}]",False,False,,[],False,17
+"itchy eyes, runny nose",23,23,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""eye itching"", ""category"": ""ophthalmological""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,22
+swollen lymph nodes in armpit and neck,98,83,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,38
+"sore throat,  headache",22,22,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,22
+"diarrhea, runny nose",21,21,count_21_100,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,20
+bit of a sore throat,62,61,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,20
+headache and earache,21,21,count_21_100,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,20
+dolores de cabeza,31,29,count_21_100,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,17
+severe sinus congestion,46,44,count_21_100,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,23
+major headaches,51,51,count_21_100,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,15
+swollen lymph node on my neck,21,19,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,29
+pain in right knee,23,22,count_21_100,llm,"[{""term"": ""knee pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+stuffy nose and head,28,27,count_21_100,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""head pressure"", ""category"": ""neurological""}]",False,False,,[],False,20
+tenderness in arm,30,29,count_21_100,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,17
+arm just sore,77,75,count_21_100,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,13
+cloudy mind,26,26,count_21_100,llm,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,11
+nasal congestion/runny nose,43,40,count_21_100,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,27
+digestive,59,58,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""digestive"", ""category"": ""gastrointestinal""}]",False,False,,[],False,9
+nausea and chills,30,30,count_21_100,llm,"[{""term"": ""nausea"", ""category"": ""gastrointestinal""}, {""term"": ""chills"", ""category"": ""systemic""}]",False,False,,[],False,17
+bad chest cold,57,55,count_21_100,llm,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""chest cold"", ""onset"": ""new""}]",False,14
+still not sleeping well,21,21,count_21_100,llm,"[{""term"": ""sleep disturbance"", ""category"": ""neurological""}]",False,False,,[],False,23
+terrible cold,30,30,count_21_100,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,13
+a little soreness in my arm,23,22,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,27
+feeling great!!!,27,27,count_21_100,llm,[],False,False,,[],False,16
+cough dry,26,25,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,9
+dizziness in morning,25,25,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,20
+"stuffy nose, tired",38,38,count_21_100,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,18
+tender,22,21,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,6
+allergy season,30,26,count_21_100,llm,[],False,False,,"[{""condition"": ""allergy"", ""onset"": ""existing""}]",False,14
+shortness of breath and headaches,25,25,count_21_100,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,33
+cough sore throat fever,22,22,count_21_100,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,23
+"headache, nausea, dizziness",28,28,count_21_100,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,27
+gall bladder attack,31,31,count_21_100,llm,[],False,False,,"[{""condition"": ""gall bladder attack"", ""onset"": ""new""}]",False,19
+contracted covid again,30,30,count_21_100,llm,[],True,False,,[],False,22
+diarrhea for 3 days,53,53,count_21_100,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,19
+prolonged period,22,21,count_21_100,llm,"[{""term"": ""menstrual changes"", ""category"": ""reproductive""}]",False,False,,[],False,16
+feeling nauseous,29,29,count_21_100,llm,"[{""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,16
+flu/cold symptoms,30,30,count_21_100,llm,"[{""term"": ""flu-like symptoms"", ""category"": ""systemic""}]",False,False,,"[{""condition"": ""flu"", ""onset"": ""new""}, {""condition"": ""cold"", ""onset"": ""new""}]",False,17
+increased blood sugar,42,36,count_21_100,llm,"[{""term"": ""elevated blood sugar"", ""category"": ""metabolic""}]",False,False,,[],False,21
+sore through,22,22,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,12
+had covid last week,43,43,count_21_100,llm,[],True,False,,[],False,19
+have tested positive for covid,24,24,count_21_100,llm,[],True,False,,[],False,30
+bouts of dizziness,40,35,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,18
+complex migraine,21,21,count_21_100,llm,"[{""term"": ""migraine"", ""category"": ""neurological""}]",False,False,,[],False,16
+had a sinus infection.,21,21,count_21_100,llm,[],False,False,,"[{""condition"": ""sinus infection"", ""onset"": ""new""}]",False,22
+12 weeks pregnant,27,21,count_21_100,llm,[],False,True,,[],False,17
+pressure on my chest,29,26,count_21_100,llm,"[{""term"": ""chest tightness"", ""category"": ""cardiac""}]",False,False,,[],False,20
+charlie horses,24,23,count_21_100,llm,"[{""term"": ""muscle spasm"", ""category"": ""musculoskeletal""}]",False,False,,[],False,14
+nasty cold,44,44,count_21_100,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,10
+"sore throat, sinus congestion, cough",41,41,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,36
+tire easily,31,28,count_21_100,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,11
+sniffly nose,70,66,count_21_100,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,12
+allergies seasonal,22,19,count_21_100,llm,[],False,False,,"[{""condition"": ""seasonal allergies"", ""onset"": ""existing""}]",False,18
+prostrate cancer,40,39,count_21_100,llm,[],False,False,,"[{""condition"": ""prostate cancer"", ""onset"": ""existing""}]",False,16
+bell palsy,44,36,count_21_100,llm,"[{""term"": ""Bell's palsy"", ""category"": ""neurological""}]",False,False,,[],False,10
+legs swelling,41,39,count_21_100,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],False,13
+arm muscle soreness,36,33,count_21_100,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,19
+36 weeks pregnant,37,29,count_21_100,llm,[],False,True,,[],False,17
+muscle pain in arm,27,27,count_21_100,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+pharmacist,69,68,count_21_100,llm,[],False,False,,[],False,10
+painful urination,57,54,count_21_100,llm,"[{""term"": ""dysuria"", ""category"": ""urinary""}]",False,False,,[],False,17
+swollen lymph node under arm.,55,51,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,29
+sore and scratchy throat,45,44,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,24
+swollen nymph nodes,34,31,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,19
+no hunger,23,23,count_21_100,llm,"[{""term"": ""appetite loss"", ""category"": ""systemic""}]",False,False,,[],False,9
+diarrhea for 2 days,54,54,count_21_100,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,19
+"stuffy nose, watery eyes",23,23,count_21_100,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""watery eyes"", ""category"": ""ophthalmological""}]",False,False,,[],False,24
+diaherra,46,43,count_21_100,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,8
+injection site still sore,73,72,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,25
+painful skin,32,32,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""painful skin"", ""category"": ""dermatological""}]",False,False,,[],False,12
+doctor office,32,30,count_21_100,llm,[],False,False,doctor_visit,[],False,13
+respiratory cold,37,37,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""respiratory cold"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,16
+possible cold,27,27,count_21_100,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""unclear""}]",False,13
+15 weeks pregnant,29,22,count_21_100,llm,[],False,True,,[],False,17
+shoulder and back pain,32,32,count_21_100,llm,"[{""term"": ""shoulder pain"", ""category"": ""musculoskeletal""}, {""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,22
+sore throat- mild,74,67,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,17
+hashimotos,47,41,count_21_100,llm,[],False,False,,"[{""condition"": ""hashimotos"", ""onset"": ""existing""}]",False,10
+tingling lips and tongue,32,31,count_21_100,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,24
+fall,33,32,count_21_100,llm,"[{""term"": ""other"", ""raw"": ""fall"", ""category"": ""musculoskeletal""}]",False,False,,[],False,4
+diarrhea & vomiting,21,21,count_21_100,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}, {""term"": ""vomiting"", ""category"": ""gastrointestinal""}]",False,False,,[],False,19
+swelling ankles,26,26,count_21_100,llm,"[{""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],False,15
+out of sorts,23,23,count_21_100,llm,"[{""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,12
+gallbladder issues,90,90,count_21_100,llm,[],False,False,,"[{""condition"": ""gallbladder issues"", ""onset"": ""unclear""}]",False,18
+cold/flu like,21,21,count_21_100,llm,"[{""term"": ""flu-like symptoms"", ""category"": ""systemic""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""unclear""}, {""condition"": ""flu"", ""onset"": ""unclear""}]",False,13
+raynauds,26,25,count_21_100,llm,[],False,False,,"[{""condition"": ""raynauds"", ""onset"": ""existing""}]",False,8
+sore throat cough headache,34,34,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,26
+heavier period than normal,29,29,count_21_100,llm,"[{""term"": ""heavy periods"", ""category"": ""reproductive""}]",False,False,,[],False,26
+"dizziness, mild",97,87,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,15
+throat and ear pain,36,35,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,19
+slight running nose,39,39,count_21_100,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,19
+"stuffy/runny nose, sore throat",22,21,count_21_100,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,30
+feel sick,33,33,count_21_100,llm,"[{""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,9
+swelling of hands,32,31,count_21_100,llm,"[{""term"": ""skin swelling"", ""category"": ""dermatological""}]",False,False,,[],False,17
+light soreness,27,25,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,14
+slept poorly last night,22,22,count_21_100,llm,"[{""term"": ""sleep disturbance"", ""category"": ""neurological""}]",False,False,,[],False,23
+"joint pain, headache",22,22,count_21_100,llm,"[{""term"": ""arthralgia"", ""category"": ""musculoskeletal""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,20
+slight pain at the injection site,27,26,count_21_100,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,33
+sore throat swollen lymph nodes,21,20,count_21_100,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,31
+joint pain in my knees,25,25,count_21_100,llm,"[{""term"": ""arthralgia"", ""category"": ""musculoskeletal""}, {""term"": ""knee pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,22
+swollen lymph nodes on left side,46,40,count_21_100,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,32
+still have diarrhea,29,28,count_21_100,llm,"[{""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,19
+"sniffles, sneezing",46,44,count_21_100,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}]",False,False,,[],False,18
+mrsa,41,39,count_21_100,llm,[],False,False,,"[{""condition"": ""mrsa"", ""onset"": ""unclear""}]",False,4
+some lower back pain,31,31,count_21_100,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+running noses,29,28,count_21_100,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,13
+rash at the injection site,86,85,count_21_100,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}, {""term"": ""injection site redness"", ""category"": ""injection_site""}]",False,False,,[],False,26
+dizzy and brain fog,33,32,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,19
+axillary pain on side of injection,36,34,count_21_100,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,34
+arm was a little sore,23,23,count_21_100,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+facial numbness and tingling,23,23,count_21_100,llm,"[{""term"": ""numbness"", ""category"": ""neurological""}, {""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,28
+"sneezing, runny nose, watery eyes",21,21,count_21_100,llm,"[{""term"": ""sneezing"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""watery eyes"", ""category"": ""ophthalmological""}]",False,False,,[],False,33
+bruising at injection sight,32,32,count_21_100,llm,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,27
+fatiga,22,22,count_21_100,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,6
+a little dizzy at times,52,51,count_21_100,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,23
+back discomfort,29,28,count_21_100,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,15
+feeling tired.,58,58,count_21_100,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,14
+chills and headache,103,103,count_101_plus,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,19
+swollen lymph nodes in armpit on injection side,113,101,count_101_plus,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,47
+mareo,342,277,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,5
+fatigue and brain fog,129,126,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,21
+sore/scratchy throat,106,103,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,20
+dry lips,109,90,count_101_plus,llm,"[{""term"": ""other"", ""raw"": ""dry lips"", ""category"": ""dermatological""}]",False,False,,[],False,8
+sinus inflammation,101,92,count_101_plus,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,18
+eye irritation,244,221,count_101_plus,llm,"[{""term"": ""eye redness"", ""category"": ""ophthalmological""}]",False,False,,[],False,14
+some headaches,102,101,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,14
+"chills, fatigue",125,125,count_101_plus,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,15
+allergic reaction,206,191,count_101_plus,llm,"[{""term"": ""allergic reaction"", ""category"": ""allergic""}]",False,False,,[],False,17
+sore throat and dry cough,122,118,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,25
+racing heartbeat,182,174,count_101_plus,llm,"[{""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,16
+had covid.,286,286,count_101_plus,llm,[],True,False,,[],False,10
+irritated,155,151,count_101_plus,llm,"[{""term"": ""irritability"", ""category"": ""psychiatric""}]",False,False,,[],False,9
+runny nose and coughing,132,129,count_101_plus,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,23
+"runny nose, nasal congestion",140,132,count_101_plus,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,28
+face flushing,173,169,count_101_plus,llm,"[{""term"": ""flushing"", ""category"": ""systemic""}]",False,False,,[],False,13
+a little short of breath,122,119,count_101_plus,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,24
+period,140,116,count_101_plus,llm,"[{""term"": ""menstrual changes"", ""category"": ""reproductive""}]",False,False,,[],False,6
+"headache, sore throat, fatigue",138,138,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,30
+runny noise,102,98,count_101_plus,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,11
+congestion sore throat,149,149,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,22
+mild light headedness,126,124,count_101_plus,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,21
+feeling dizzy,157,153,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,13
+labored breathing,248,216,count_101_plus,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,17
+sciatic nerve pain,121,115,count_101_plus,llm,"[{""term"": ""nerve pain"", ""category"": ""neurological""}]",False,False,,[],False,18
+had covid in january,376,376,count_101_plus,llm,[],True,False,,[],False,20
+runny stuffy nose,112,107,count_101_plus,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,17
+lung cancer,283,262,count_101_plus,llm,[],False,False,,"[{""condition"": ""lung cancer"", ""onset"": ""existing""}]",False,11
+heavy menstrual cycle,137,127,count_101_plus,llm,"[{""term"": ""heavy periods"", ""category"": ""reproductive""}]",False,False,,[],False,21
+bad allergies,168,167,count_101_plus,llm,"[{""term"": ""allergic reaction"", ""category"": ""allergic""}]",False,False,,[],False,13
+sueã±o,266,231,count_101_plus,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,6
+covid in january,310,309,count_101_plus,llm,[],True,False,,[],False,16
+a little lightheaded,338,327,count_101_plus,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,20
+soreness at site,158,155,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,16
+"fever, congestion",176,175,count_101_plus,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,17
+just a little tired,365,362,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,19
+nope.,197,146,count_101_plus,llm,[],False,False,,[],False,5
+head and chest congestion,161,150,count_101_plus,llm,"[{""term"": ""head pressure"", ""category"": ""neurological""}, {""term"": ""chest congestion"", ""category"": ""respiratory""}]",False,False,,[],False,25
+mild soreness,211,198,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,13
+"congestion, headache, fatigue",120,120,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,29
+head pressure,217,186,count_101_plus,llm,"[{""term"": ""head pressure"", ""category"": ""neurological""}]",False,False,,[],False,13
+positive covid-19,101,100,count_101_plus,llm,[],True,False,,[],False,17
+sore throat today,171,171,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,17
+burping,121,105,count_101_plus,llm,"[{""term"": ""belching"", ""category"": ""gastrointestinal""}]",False,False,,[],False,7
+arm is still sore,156,155,count_101_plus,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,17
+left ear pain,134,124,count_101_plus,llm,"[{""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,13
+soreness in the arm,190,186,count_101_plus,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,19
+"sore throat, slight cough",105,103,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,25
+"stuffy nose, scratchy throat",105,105,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,28
+ra flare,104,79,count_101_plus,llm,"[{""term"": ""rheumatoid arthritis flare"", ""category"": ""autoimmune""}]",False,False,,"[{""condition"": ""rheumatoid arthritis"", ""onset"": ""existing""}]",False,8
+passed out,192,191,count_101_plus,llm,"[{""term"": ""syncope"", ""category"": ""neurological""}]",False,False,,[],False,10
+groggy,142,133,count_101_plus,llm,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,6
+"fever, fatigue",221,221,count_101_plus,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,14
+very slight soreness at injection site,108,106,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,38
+blood in stool,345,323,count_101_plus,llm,"[{""term"": ""hematochezia"", ""category"": ""gastrointestinal""}]",False,False,,[],False,14
+nothing yet,142,140,count_101_plus,llm,[],False,False,,[],False,11
+puffy eyes,108,91,count_101_plus,llm,"[{""term"": ""eye swelling"", ""category"": ""ophthalmological""}]",False,False,,[],False,10
+cough fever,132,132,count_101_plus,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,11
+had covid again,129,129,count_101_plus,llm,[],True,False,,[],False,15
+dizziness/lightheadedness,176,164,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,25
+swollen eyes,257,223,count_101_plus,llm,"[{""term"": ""eye swelling"", ""category"": ""ophthalmological""}]",False,False,,[],False,12
+primary care physician,101,99,count_101_plus,llm,[],False,False,doctor_visit,[],False,22
+facial tingling,159,133,count_101_plus,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,15
+cant sleep,224,213,count_101_plus,llm,"[{""term"": ""insomnia"", ""category"": ""neurological""}]",False,False,,[],False,10
+tingling in feet,145,128,count_101_plus,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,16
+sweat,215,212,count_101_plus,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,5
+i got covid in january,109,109,count_101_plus,llm,[],True,False,,[],False,22
+dolor de garganta,305,250,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,17
+breast cancer surgery,137,136,count_101_plus,llm,[],False,False,surgery,"[{""condition"": ""breast cancer"", ""onset"": ""existing""}]",False,21
+runny nose & cough,113,105,count_101_plus,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,18
+"cough, headache, fatigue",101,101,count_101_plus,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,24
+some chest pain,134,134,count_101_plus,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,15
+flush face,103,99,count_101_plus,llm,"[{""term"": ""flushing"", ""category"": ""systemic""}]",False,False,,[],False,10
+my eyes hurt,116,115,count_101_plus,llm,"[{""term"": ""eye pain"", ""category"": ""ophthalmological""}]",False,False,,[],False,12
+left eye twitching,138,125,count_101_plus,llm,"[{""term"": ""muscle twitching"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+drowsiness,426,403,count_101_plus,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,10
+lite headed,126,120,count_101_plus,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,11
+i have bronchitis,118,115,count_101_plus,llm,[],False,False,,"[{""condition"": ""bronchitis"", ""onset"": ""existing""}]",False,17
+headache and diarrhea,223,223,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,21
+itchy nose,125,115,count_101_plus,llm,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,10
+rash on arms,135,133,count_101_plus,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}]",False,False,,[],False,12
+restless,122,120,count_101_plus,llm,"[{""term"": ""other"", ""raw"": ""restless"", ""category"": ""psychiatric""}]",False,False,,[],False,8
+slight soreness at the injection site,104,102,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,37
+sinus congestion and headache,125,122,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,29
+shakey,187,178,count_101_plus,llm,"[{""term"": ""tremor"", ""category"": ""neurological""}]",False,False,,[],False,6
+lung pain,114,107,count_101_plus,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,9
+cold/flu like symptoms,151,151,count_101_plus,llm,"[{""term"": ""flu-like symptoms"", ""category"": ""systemic""}]",False,False,,[],False,22
+mucho sueã±o,112,99,count_101_plus,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,12
+slightly elevated heart rate,119,114,count_101_plus,llm,"[{""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,28
+loss of taste/smell,104,94,count_101_plus,llm,"[{""term"": ""loss of taste"", ""category"": ""sensory""}, {""term"": ""anosmia"", ""category"": ""sensory""}]",False,False,,[],False,19
+sinus infection symptoms,125,121,count_101_plus,llm,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""sinus infection"", ""onset"": ""unclear""}, {""condition"": ""sinus pain"", ""onset"": ""unclear""}]",False,24
+sore throat (mild),153,140,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,18
+sleeping,141,134,count_101_plus,llm,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,8
+i have rheumatoid arthritis,158,136,count_101_plus,llm,[],False,False,,"[{""condition"": ""rheumatoid arthritis"", ""onset"": ""existing""}]",False,27
+back pain.,242,237,count_101_plus,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,10
+dizzy/light headed,149,145,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,18
+i got shingles,123,121,count_101_plus,llm,"[{""term"": ""shingles"", ""category"": ""dermatological""}]",False,False,,"[{""condition"": ""shingles"", ""onset"": ""new""}]",False,14
+stuffy nose and sneezing,159,157,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}]",False,False,,[],False,24
+back and leg pain,121,118,count_101_plus,llm,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}, {""term"": ""leg pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,17
+just arm soreness,102,100,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,17
+croup,138,138,count_101_plus,llm,[],False,False,,"[{""condition"": ""croup"", ""onset"": ""new""}]",False,5
+pulmonary embolism,340,322,count_101_plus,llm,"[{""term"": ""pulmonary embolism"", ""category"": ""hematological""}]",False,False,,[],False,18
+dizzy and light headed,117,113,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,22
+angina,140,131,count_101_plus,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,6
+arm still hurts,101,99,count_101_plus,llm,"[{""term"": ""arm pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,15
+dizziness and weakness,118,114,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""weakness"", ""category"": ""systemic""}]",False,False,,[],False,22
+flu like symptoms.,173,173,count_101_plus,llm,"[{""term"": ""flu-like symptoms"", ""category"": ""systemic""}]",False,False,,[],False,18
+neck hurts,136,127,count_101_plus,llm,"[{""term"": ""neck pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,10
+throat tightness,156,143,count_101_plus,llm,"[{""term"": ""throat swelling"", ""category"": ""allergic""}]",False,False,,[],False,16
+knee joint pain,138,137,count_101_plus,llm,"[{""term"": ""knee pain"", ""category"": ""musculoskeletal""}, {""term"": ""arthralgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,15
+feeling weak,149,146,count_101_plus,llm,"[{""term"": ""weakness"", ""category"": ""systemic""}]",False,False,,[],False,12
+swollen lymph node in armpit on injection side,150,139,count_101_plus,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,46
+fast heartbeat,439,408,count_101_plus,llm,"[{""term"": ""tachycardia"", ""category"": ""cardiac""}]",False,False,,[],False,14
+chills and body aches,114,114,count_101_plus,llm,"[{""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+severe congestion,179,167,count_101_plus,llm,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}]",False,False,,[],False,17
+light dizziness,243,230,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,15
+soreness on injection site,160,155,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,26
+runny nose and scratchy throat,128,125,count_101_plus,llm,"[{""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,30
+"headache, fever",118,117,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,15
+ringing in ears.,160,142,count_101_plus,llm,"[{""term"": ""tinnitus"", ""category"": ""audiological""}]",False,False,,[],False,16
+muscle and joint aches,120,120,count_101_plus,llm,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""arthralgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,22
+im good,118,102,count_101_plus,llm,[],False,False,,[],False,7
+"sore throat, fatigue, headache",124,124,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,30
+constant headache,403,396,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,17
+out of breath,235,220,count_101_plus,llm,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,13
+tingling tongue,147,131,count_101_plus,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,15
+soreness in my arm,170,167,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,18
+fine,128,124,count_101_plus,llm,[],False,False,,[],False,4
+swelling lymph nodes,110,100,count_101_plus,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,20
+arm is very sore,143,143,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,16
+injection site is hot to the touch,104,102,count_101_plus,llm,"[{""term"": ""injection site warmth"", ""category"": ""injection_site""}]",False,False,,[],False,34
+racing heart beat,104,101,count_101_plus,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}]",False,False,,[],False,17
+slightly sore at injection site,138,138,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,31
+tender at injection site,126,119,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,24
+"cough, congestion, fever",139,139,count_101_plus,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""chest congestion"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}]",False,False,,[],False,24
+tingling in face,137,133,count_101_plus,llm,"[{""term"": ""paresthesia"", ""category"": ""neurological""}]",False,False,,[],False,16
+swollen lymph gland,123,109,count_101_plus,llm,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,19
+covid+,151,150,count_101_plus,llm,[],True,False,,[],False,6
+tenderness,114,103,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,10
+"congestion, runny nose, sore throat",157,155,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,35
+norovirus,166,166,count_101_plus,llm,[],False,False,,"[{""condition"": ""norovirus"", ""onset"": ""new""}]",False,9
+slight metallic taste,106,102,count_101_plus,llm,"[{""term"": ""dysgeusia"", ""category"": ""sensory""}]",False,False,,[],False,21
+"sore throat, tired",178,177,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,18
+"cough, scratchy throat",141,138,count_101_plus,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,22
+rhinitis,215,188,count_101_plus,llm,[],False,False,,"[{""condition"": ""rhinitis"", ""onset"": ""new""}]",False,8
+stuffy runny nose,181,162,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}]",False,False,,[],False,17
+headache and congestion,178,178,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,23
+headache nausea,171,171,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,15
+slight upset stomach,109,107,count_101_plus,llm,"[{""term"": ""other"", ""raw"": ""upset stomach"", ""category"": ""gastrointestinal""}]",False,False,,[],False,20
+trigeminal neuralgia,150,119,count_101_plus,llm,"[{""term"": ""nerve pain"", ""category"": ""neurological""}]",False,False,,"[{""condition"": ""trigeminal neuralgia"", ""onset"": ""unclear""}]",False,20
+muscle fatigue,149,137,count_101_plus,llm,"[{""term"": ""muscle weakness"", ""category"": ""musculoskeletal""}]",False,False,,[],False,14
+"lightheaded, dizzy",227,222,count_101_plus,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,18
+tested positive for covid yesterday,178,178,count_101_plus,llm,[],True,False,,[],False,35
+sensitive teeth,146,133,count_101_plus,llm,"[{""term"": ""tooth sensitivity"", ""category"": ""dental""}]",False,False,,[],False,15
+general fatigue,167,167,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,15
+heart pounding,135,131,count_101_plus,llm,"[{""term"": ""palpitations"", ""category"": ""cardiac""}]",False,False,,[],False,14
+throat ache,186,168,count_101_plus,llm,"[{""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,11
+armpit hurts,144,131,count_101_plus,llm,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,12
+very slight headache,425,420,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,20
+right ear pain,104,99,count_101_plus,llm,"[{""term"": ""ear pain"", ""category"": ""audiological""}]",False,False,,[],False,14
+herpes outbreak,205,184,count_101_plus,llm,"[{""term"": ""cold sores"", ""category"": ""dermatological""}]",False,False,,[],False,15
+covid 19 positive,359,356,count_101_plus,llm,[],True,False,,[],False,17
+blurry eyes,118,109,count_101_plus,llm,"[{""term"": ""blurry vision"", ""category"": ""ophthalmological""}]",False,False,,[],False,11
+nervous,101,93,count_101_plus,llm,"[{""term"": ""anxiety"", ""category"": ""psychiatric""}]",False,False,,[],False,7
+"tired, headache",116,116,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,15
+cansancio,201,183,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,9
+cough and wheezing,137,131,count_101_plus,llm,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""wheezing"", ""category"": ""respiratory""}]",False,False,,[],False,18
+a head cold,120,120,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}]",False,11
+shakes,272,259,count_101_plus,llm,"[{""term"": ""tremor"", ""category"": ""neurological""}]",False,False,,[],False,6
+"fatigue, diarrhea",141,141,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""diarrhea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,17
+post menopausal bleeding,125,121,count_101_plus,llm,"[{""term"": ""vaginal bleeding"", ""category"": ""reproductive""}]",False,False,,[],False,24
+fever and sore throat,132,132,count_101_plus,llm,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,21
+my arm is a little sore,104,100,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,23
+im pregnant,285,263,count_101_plus,llm,[],False,True,,[],False,11
+mild chest pains,109,100,count_101_plus,llm,"[{""term"": ""chest pain"", ""category"": ""cardiac""}]",False,False,,[],False,16
+lupus,480,297,count_101_plus,llm,[],False,False,,"[{""condition"": ""lupus"", ""onset"": ""existing""}]",False,5
+parosmia,148,124,count_101_plus,llm,"[{""term"": ""parosmia"", ""category"": ""sensory""}]",False,False,,[],False,8
+chills last night,202,202,count_101_plus,llm,"[{""term"": ""chills"", ""category"": ""systemic""}]",False,False,,[],False,17
+"fatigue, muscle aches",163,162,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,21
+light head,160,158,count_101_plus,llm,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,10
+dizzines,170,164,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,8
+muscle spasm,189,186,count_101_plus,llm,"[{""term"": ""muscle spasm"", ""category"": ""musculoskeletal""}]",False,False,,[],False,12
+dizziness/lightheaded,236,224,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}, {""term"": ""lightheadedness"", ""category"": ""neurological""}]",False,False,,[],False,21
+much better today,105,104,count_101_plus,llm,[],False,False,,[],False,17
+rash at injection site.,117,115,count_101_plus,llm,"[{""term"": ""rash"", ""category"": ""dermatological""}, {""term"": ""injection site redness"", ""category"": ""injection_site""}]",False,False,,[],False,23
+bruises,102,89,count_101_plus,llm,"[{""term"": ""bruising"", ""category"": ""dermatological""}]",False,False,,[],False,7
+fatigue and sore throat,125,125,count_101_plus,llm,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,23
+severe night sweats,104,99,count_101_plus,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,19
+a bit dizzy,278,274,count_101_plus,llm,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,11
+testicular pain,128,113,count_101_plus,llm,"[{""term"": ""testicular pain"", ""category"": ""reproductive""}]",False,False,,[],False,15
+"congestion, fatigue",333,332,count_101_plus,llm,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,19
+foggy mind,176,168,count_101_plus,llm,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,10
+increased migraines,117,114,count_101_plus,llm,"[{""term"": ""migraine"", ""category"": ""neurological""}]",False,False,,[],False,19
+muscle soreness at injection site,327,317,count_101_plus,llm,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,33
+sweating profusely,148,142,count_101_plus,llm,"[{""term"": ""sweating"", ""category"": ""systemic""}]",False,False,,[],False,18
+cold and flu,141,138,count_101_plus,llm,[],False,False,,"[{""condition"": ""cold"", ""onset"": ""new""}, {""condition"": ""flu"", ""onset"": ""new""}]",False,12
+occasional headaches,138,137,count_101_plus,llm,"[{""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,20
+i had covid in december,117,117,count_101_plus,llm,[],True,False,,[],False,23
+black and blue at injection site,158,127,dict_matched,llm_on_dict,"[{""term"": ""injection site bruising"", ""category"": ""injection_site""}]",False,False,,[],False,32
+same as yesterday,164,145,dict_matched,llm_on_dict,[],False,False,,[],False,17
+pain in armpit still,3,3,dict_matched,llm_on_dict,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,20
+no thank u,10,8,dict_matched,llm_on_dict,[],False,False,,[],False,10
+"sore throat, chills and congestion",2,2,dict_matched,llm_on_dict,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""chills"", ""category"": ""systemic""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,34
+sinus problem,49,48,dict_matched,llm_on_dict,"[{""term"": ""sinus pain"", ""category"": ""respiratory""}]",False,False,,[],False,13
+a-fib,330,310,dict_matched,llm_on_dict,"[{""term"": ""irregular heartbeat"", ""category"": ""cardiac""}]",False,False,,[],False,5
+"anxiety, depression",73,66,dict_matched,llm_on_dict,"[{""term"": ""anxiety"", ""category"": ""psychiatric""}, {""term"": ""depression"", ""category"": ""psychiatric""}]",False,False,,[],False,19
+swollen lips,226,201,dict_matched,llm_on_dict,"[{""term"": ""facial swelling"", ""category"": ""allergic""}]",False,False,,[],False,12
+heavy chest congestion,10,10,dict_matched,llm_on_dict,"[{""term"": ""chest congestion"", ""category"": ""respiratory""}]",False,False,,[],False,22
+arthritis in thumb,3,3,dict_matched,llm_on_dict,"[{""term"": ""arthralgia"", ""category"": ""musculoskeletal""}]",False,False,,"[{""condition"": ""arthritis"", ""onset"": ""existing""}]",False,18
+i have breast cancer,23,22,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""breast cancer"", ""onset"": ""existing""}]",False,20
+seasonal allergy like symptoms,8,8,dict_matched,llm_on_dict,"[{""term"": ""other"", ""raw"": ""seasonal allergy like symptoms"", ""category"": ""allergic""}]",False,False,,[],False,30
+finger twitching,8,7,dict_matched,llm_on_dict,"[{""term"": ""muscle twitching"", ""category"": ""musculoskeletal""}]",False,False,,[],False,16
+heartburn acid reflux,3,3,dict_matched,llm_on_dict,"[{""term"": ""acid reflux"", ""category"": ""gastrointestinal""}]",False,False,,[],False,21
+diagnosis of diabetes,7,7,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""diabetes"", ""onset"": ""new""}]",False,21
+myasthenia gravis,86,57,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""myasthenia gravis"", ""onset"": ""existing""}]",False,17
+"coughing, runny nose, fever, headache",3,3,dict_matched,llm_on_dict,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""headache"", ""category"": ""neurological""}]",False,False,,[],False,37
+dizness,12,5,dict_matched,llm_on_dict,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,7
+esophagitis,29,28,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""esophagitis"", ""onset"": ""unclear""}]",False,11
+stuffy nose. sore throat.,19,19,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,25
+legs and feet ache,2,2,dict_matched,llm_on_dict,"[{""term"": ""leg pain"", ""category"": ""musculoskeletal""}, {""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+swollen lymph node on armpit,20,18,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,28
+very slight fatigue,52,52,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,19
+"congestion, cough at night",2,2,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,26
+trouble concentrating.,9,9,dict_matched,llm_on_dict,"[{""term"": ""cognitive impairment"", ""category"": ""neurological""}]",False,False,,[],False,22
+feel off,21,21,dict_matched,llm_on_dict,"[{""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,8
+fatigue and aches,48,48,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,17
+want to sleep,10,9,dict_matched,llm_on_dict,"[{""term"": ""hypersomnia"", ""category"": ""neurological""}]",False,False,,[],False,13
+gland in armpit swollen,7,7,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,23
+shaky,500,477,dict_matched,llm_on_dict,"[{""term"": ""tremor"", ""category"": ""neurological""}]",False,False,,[],False,5
+soreness in axilla,8,8,dict_matched,llm_on_dict,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+swollen armpit  lymph node,2,2,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,26
+nausea throughout the day,4,4,dict_matched,llm_on_dict,"[{""term"": ""nausea"", ""category"": ""gastrointestinal""}]",False,False,,[],False,25
+acute bronchitis,278,273,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""bronchitis"", ""onset"": ""new""}]",False,16
+sore armpit area on injection arm,2,2,dict_matched,llm_on_dict,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,33
+alzheimer's,3,2,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""alzheimer's"", ""onset"": ""existing""}]",False,11
+ectopic pregnancy,99,95,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""ectopic pregnancy"", ""onset"": ""new""}]",False,17
+lymph node swelling under my arm,7,7,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,32
+doctors office,97,91,dict_matched,llm_on_dict,[],False,False,doctor_visit,[],False,14
+lymph node pain under arm,65,63,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,25
+"shaky, dizzy",6,6,dict_matched,llm_on_dict,"[{""term"": ""tremor"", ""category"": ""neurological""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,12
+pain,351,337,dict_matched,llm_on_dict,"[{""term"": ""other"", ""raw"": ""pain"", ""category"": ""systemic""}]",False,False,,[],False,4
+arm slightly sore,151,151,dict_matched,llm_on_dict,"[{""term"": ""injection site pain"", ""category"": ""injection_site""}]",False,False,,[],False,17
+hot flushes,78,73,dict_matched,llm_on_dict,"[{""term"": ""hot flashes"", ""category"": ""systemic""}]",False,False,,[],False,11
+heart murmur,134,132,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""heart murmur"", ""onset"": ""unclear""}]",False,12
+bacteria infection,10,10,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""bacterial infection"", ""onset"": ""new""}]",False,18
+feeling tired,386,380,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,13
+mono,152,149,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""mono"", ""onset"": ""new""}]",False,4
+tired,11580,11043,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,5
+"congestion, cough, sore throat.",24,24,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,31
+lymph pain on side of injection,5,4,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}, {""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,31
+covid doctors office,8,8,dict_matched,llm_on_dict,[],True,False,doctor_visit,[],False,20
+"sore throat, congestion, and cough",17,17,dict_matched,llm_on_dict,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,34
+flu/cold,54,53,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""flu"", ""onset"": ""new""}, {""condition"": ""cold"", ""onset"": ""new""}]",False,8
+"headache, fatigue",1002,998,dict_matched,llm_on_dict,"[{""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,17
+"stuffy nose, fatigue",83,83,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,20
+itchy back,55,52,dict_matched,llm_on_dict,"[{""term"": ""itching"", ""category"": ""dermatological""}]",False,False,,[],False,10
+tiredness all the time,5,5,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,22
+lower back pains,57,56,dict_matched,llm_on_dict,"[{""term"": ""back pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,16
+stuffy nose; sneezing,5,5,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}]",False,False,,[],False,21
+congested  sore throat,2,2,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,22
+good.,18,18,dict_matched,llm_on_dict,[],False,False,,[],False,5
+sick,413,406,dict_matched,llm_on_dict,"[{""term"": ""other"", ""raw"": ""sick"", ""category"": ""systemic""}]",False,False,,[],False,4
+knee and foot pain,5,5,dict_matched,llm_on_dict,"[{""term"": ""knee pain"", ""category"": ""musculoskeletal""}, {""term"": ""foot pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,18
+armpit discomfort,81,71,dict_matched,llm_on_dict,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}]",False,False,,[],False,17
+no sense of taste and smell,2,2,dict_matched,llm_on_dict,"[{""term"": ""loss of taste"", ""category"": ""sensory""}, {""term"": ""anosmia"", ""category"": ""sensory""}]",False,False,,[],False,27
+had covid august 2021,3,3,dict_matched,llm_on_dict,[],True,False,,[],False,21
+high anxiety and depression,3,3,dict_matched,llm_on_dict,"[{""term"": ""anxiety"", ""category"": ""psychiatric""}, {""term"": ""depression"", ""category"": ""psychiatric""}]",False,False,,[],False,27
+lump in armpit.,7,6,dict_matched,llm_on_dict,"[{""term"": ""injection site lump"", ""category"": ""injection_site""}]",False,False,,[],False,15
+a lot of brain fog,8,8,dict_matched,llm_on_dict,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,18
+"slight cough, sneezing",6,6,dict_matched,llm_on_dict,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""sneezing"", ""category"": ""respiratory""}]",False,False,,[],False,22
+mass in lung,3,3,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""lung mass"", ""onset"": ""unclear""}]",False,12
+prolonged and heavy period,2,2,dict_matched,llm_on_dict,"[{""term"": ""heavy periods"", ""category"": ""reproductive""}]",False,False,,[],False,26
+severe,109,107,dict_matched,llm_on_dict,"[{""term"": ""other"", ""raw"": ""severe"", ""category"": ""systemic""}]",False,False,,[],False,6
+shortness  of breath,22,22,dict_matched,llm_on_dict,"[{""term"": ""shortness of breath"", ""category"": ""respiratory""}]",False,False,,[],False,20
+light headed/dizzy,237,230,dict_matched,llm_on_dict,"[{""term"": ""lightheadedness"", ""category"": ""neurological""}, {""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,18
+lymph node swollen under left arm,11,11,dict_matched,llm_on_dict,"[{""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,33
+eye stye,86,71,dict_matched,llm_on_dict,"[{""term"": ""other"", ""raw"": ""eye stye"", ""category"": ""ophthalmological""}]",False,False,,[],False,8
+feeling uneasy,6,6,dict_matched,llm_on_dict,"[{""term"": ""malaise"", ""category"": ""systemic""}]",False,False,,[],False,14
+moderate dizziness,164,151,dict_matched,llm_on_dict,"[{""term"": ""dizziness"", ""category"": ""neurological""}]",False,False,,[],False,18
+leg cramps and swelling,2,2,dict_matched,llm_on_dict,"[{""term"": ""muscle spasm"", ""category"": ""musculoskeletal""}, {""term"": ""peripheral edema"", ""category"": ""systemic""}]",False,False,,[],False,23
+had pneumonia,64,64,dict_matched,llm_on_dict,[],False,False,,"[{""condition"": ""pneumonia"", ""onset"": ""new""}]",False,13
+still feel foggy,3,3,dict_matched,llm_on_dict,"[{""term"": ""brain fog"", ""category"": ""neurological""}]",False,False,,[],False,16
+"cough, runny nose, congestion",174,172,dict_matched,llm_on_dict,"[{""term"": ""cough"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,29
+sluggish,412,398,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,8
+sore throat and stuffy nose,506,488,dict_matched,llm_on_dict,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""nasal congestion"", ""category"": ""respiratory""}]",False,False,,[],False,27
+palpitation,141,126,dict_matched,llm_on_dict,"[{""term"": ""palpitations"", ""category"": ""cardiac""}]",False,False,,[],False,11
+i feel week,3,3,dict_matched,llm_on_dict,"[{""term"": ""weakness"", ""category"": ""systemic""}]",False,False,,[],False,11
+"congestion, runny nose, fatigue",47,47,dict_matched,llm_on_dict,"[{""term"": ""nasal congestion"", ""category"": ""respiratory""}, {""term"": ""runny nose"", ""category"": ""respiratory""}, {""term"": ""fatigue"", ""category"": ""systemic""}]",False,False,,[],False,31
+fatigue and a cough,8,8,dict_matched,llm_on_dict,"[{""term"": ""fatigue"", ""category"": ""systemic""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,19
+sinus drainage in throat,4,4,dict_matched,llm_on_dict,"[{""term"": ""post-nasal drip"", ""category"": ""respiratory""}]",False,False,,[],False,24
+"sore throat, headache, body ache, cough",3,3,dict_matched,llm_on_dict,"[{""term"": ""sore throat"", ""category"": ""respiratory""}, {""term"": ""headache"", ""category"": ""neurological""}, {""term"": ""myalgia"", ""category"": ""musculoskeletal""}, {""term"": ""cough"", ""category"": ""respiratory""}]",False,False,,[],False,39
+"armpit pain, swollen lymph nodes",9,9,dict_matched,llm_on_dict,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,32
+my hand shakes,2,2,dict_matched,llm_on_dict,"[{""term"": ""tremor"", ""category"": ""neurological""}]",False,False,,[],False,14
+numbness in hands and feet,55,47,dict_matched,llm_on_dict,"[{""term"": ""numbness"", ""category"": ""neurological""}]",False,False,,[],False,26
+pain all over,20,20,dict_matched,llm_on_dict,"[{""term"": ""myalgia"", ""category"": ""musculoskeletal""}]",False,False,,[],False,13
+i contracted covid.,209,209,dict_matched,llm_on_dict,[],True,False,,[],False,19
+pain in axillary lymph nodes,17,17,dict_matched,llm_on_dict,"[{""term"": ""axillary pain"", ""category"": ""musculoskeletal""}, {""term"": ""lymphadenopathy"", ""category"": ""systemic""}]",False,False,,[],False,28
+low grade fever and sore throat,5,5,dict_matched,llm_on_dict,"[{""term"": ""fever"", ""category"": ""systemic""}, {""term"": ""sore throat"", ""category"": ""respiratory""}]",False,False,,[],False,31

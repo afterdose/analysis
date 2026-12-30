@@ -1,0 +1,47 @@
+{
+  "description": "PII redaction audit manifest \u2014 no original text stored",
+  "total_rows_redacted": 44,
+  "total_pattern_row_pairs": 55,
+  "by_category": {
+    "XXX-XXX-XXXX": {
+      "patterns": 35,
+      "rows": 35
+    },
+    "[APPEAL REFERENCE]": {
+      "patterns": 1,
+      "rows": 1
+    },
+    "[DATE]": {
+      "patterns": 3,
+      "rows": 3
+    },
+    "[DOB]": {
+      "patterns": 1,
+      "rows": 1
+    },
+    "[FIRST NAME]": {
+      "patterns": 2,
+      "rows": 2
+    },
+    "[NAME]": {
+      "patterns": 7,
+      "rows": 6
+    },
+    "[PRESCRIPTION REFERENCE]": {
+      "patterns": 1,
+      "rows": 1
+    },
+    "[REDACTED EMAIL]": {
+      "patterns": 3,
+      "rows": 3
+    },
+    "[STREET ADDRESS]": {
+      "patterns": 1,
+      "rows": 1
+    },
+    "[TIME]": {
+      "patterns": 1,
+      "rows": 1
+    }
+  }
+}
