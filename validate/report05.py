@@ -343,7 +343,7 @@ def verify_tables(v, counts, path):
             continue
         rows = [[cell.strip() for cell in line.strip().removeprefix("|").removesuffix("|").split("|")]
                 for line in lines]
-        if not all(re.fullmatch(r":?-+:?", cell) for cell in rows[1]):
+        if len(rows[0]) != len(rows[1]) or not all(re.fullmatch(r":?-+:?", cell) for cell in rows[1]):
             continue
         header = tuple(rows[0])
         if header in tables:

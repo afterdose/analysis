@@ -305,6 +305,8 @@ SIX_MONTH_TABLE = """| 3-month answer | 6m Yes | 6m No | 6m Blank | 6m Missing |
 
 
 @pytest.mark.parametrize("markdown,expected_failure", [
+    pytest.param(SIX_MONTH_TABLE.replace("| --- | ---: |", "| --- |", 1),
+                 "r5.table.6m Yes", id="malformed-separator"),
     pytest.param(SIX_MONTH_TABLE.replace("6m No | 6m Blank", "6m Blank | 6m No"),
                  "r5.table.6m Yes", id="swapped-columns"),
     pytest.param(SIX_MONTH_TABLE.replace("Yes | 2", "Yes | 9") + "\n" + SIX_MONTH_TABLE,
